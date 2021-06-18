@@ -1,4 +1,3 @@
-# Coding Standards
 Coding standards allow all team members to quickly and consistently make changes to existing code or create new projects that will be easily modified later.
 
 Since Drupal is our CMS platform of choice, our coding standards adopt and expand upon the [Drupal Coding Standards](https://www.drupal.org/docs/develop/standards), as well as best practices for using the methodologies detailed later in this document.
