@@ -1,0 +1,1 @@
+This documentation is licensed under the [**CC BY 3.0 License**](http://creativecommons.org/licenses/by/3.0/) and is subject to change based on internal feedback, or as new web standards arise or best practices evolve.
