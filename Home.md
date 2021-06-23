@@ -1,8 +1,10 @@
-This document contains standards and best practices for coding and web development at Erickson Senior Living. By maintaining consistency in coding styles and conventions, we can ease the burden of code maintenance, and mitigate risk of breakage in the future. By adhering to development best practices, we ensure optimized page loading, performance and maintainable code.
+## Promissory Development
 
-This is a living document and is subject to change based on internal feedback, or as new web standards arise or best practices evolve. The goals of this document are to:
+<dfn>Promissory Development</dfn> is the collective name for the coding standards and web development best practices used by Erickson Senior Living. 
 
-1. Foster consistency across our projects.
-2. Facilitate ease of maintenance.
-3. Ensure we create professional quality web sites.
-4. Guide onboarding of new developers or vendors.
+>**By adhering to the Promissory Development guidelines, we can more easily:**
+>
+>1. Foster consistency across our projects.
+>2. Facilitate ease of code maintenance and mitigate risk of future breakage.
+>3. Ensure we create performant, accessible web sites.
+>4. Guide onboarding of new employee developers or external vendors.
