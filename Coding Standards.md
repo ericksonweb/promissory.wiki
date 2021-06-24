@@ -1,6 +1,6 @@
 Coding standards allow all team members to quickly and consistently make changes to existing code or create new projects that will be easily modified later.
 
-Drupal is the CMS platform of choice for <abbr title="Erickson Senior Living">ESL</abbr> &mdash; and as such, the Promissory Development coding standards adopt and expand upon the [Drupal Coding Standards](https://www.drupal.org/docs/develop/standards). However, Promissory Design standards can be applied to any platform and should supersede any other platform-specific standards, except in cases where platform-specific code is required to enable proprietary functionality.
+Drupal is the CMS platform of choice for <abbr title="Erickson Senior Living">ESL</abbr> &mdash; and as such, the Promissory Development coding standards adopt and expand upon the [Drupal Coding Standards](https://www.drupal.org/docs/develop/standards). However, on their own, Promissory Development standards can be applied to any platform and should supersede any other platform-specific standards, except in cases where platform-specific code is required to enable proprietary functionality.
 
 ---
 
