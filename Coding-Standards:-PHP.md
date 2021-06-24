@@ -72,11 +72,11 @@ Type                   | Operator
 -----------------------|-----------------------------------------------
 Assignment             | `=`
 Arithmetic             | `+`, `-`, `*`, `**`, `/`, `%`
-Arithmetic Assignment  | `+=`, `-=`, `*=`, `/=`, `%=`
+Arithmetic Assignment  | `+=`, `-=`, `*=`, `**=`, `/=`, `%=`
 Comparison             | `==`, `===`, `!=`, `!==`, `<`, `<=`, `>`, `>=`
 Concatenate            | `.`
 Concatenate Assignment | `.=`
-Logical                | `&&`, `||`, `and`, `or`, `xor`
+Logical                | `&&`, `\|\|`, `and`, `or`, `xor`
 
 ### Ternary operator
 The ternary operator is a shorthand replacement for a simple if/else statement, and accepts three (or optionally two) values.
