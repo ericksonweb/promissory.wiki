@@ -58,25 +58,25 @@ Operators evaluate one or more values and return the result. Operators can be gr
 * Are used on only one value.
 * Do **not** include a space between the operator and the variable or number it is operating on: `$a++`
 
-Type                | Operator
---------------------|-----------
-Not                 | `!`
-Increment/Decrement | `++`, `--`
+Type | Operator
+-----|---------
+[Not](https://www.php.net/manual/en/language.operators.logical.php#language.operators.logical) | `!`
+[Increment/Decrement](https://www.php.net/manual/en/language.operators.increment.php#language.operators.increment) | `++`, `--`
 
 ### Binary operators
 
 * Are used *between* two values.
 * Always include a space before and after the operator: `$a + $b`
 
-Type                   | Operator
------------------------|-----------------------------------------------
-Assignment             | `=`
-Arithmetic             | `+`, `-`, `*`, `**`, `/`, `%`
-Arithmetic Assignment  | `+=`, `-=`, `*=`, `**=`, `/=`, `%=`
-Comparison             | `==`, `===`, `!=`, `!==`, `<`, `<=`, `>`, `>=`
-Concatenate            | `.`
-Concatenate Assignment | `.=`
-Logical                | `&&`, `\|\|`, `and`, `or`, `xor`
+Type | Operator
+-----|---------
+[Assignment](https://www.php.net/manual/en/language.operators.assignment.php#language.operators.assignment) | `=`
+[Arithmetic](https://www.php.net/manual/en/language.operators.arithmetic.php#language.operators.arithmetic) | `+`, `-`, `*`, `**`, `/`, `%`
+[Arithmetic Assignment](https://www.php.net/manual/en/language.operators.assignment.php#language.operators.assignment.arithmetic) | `+=`, `-=`, `*=`, `**=`, `/=`, `%=`
+[Comparison](https://www.php.net/manual/en/language.operators.comparison.php#language.operators.comparison) | `==`, `===`, `!=`, `!==`, `<`, `<=`, `>`, `>=`
+[Concatenate](https://www.php.net/manual/en/language.operators.string.php#language.operators.string) | `.`
+[Concatenate Assignment](https://www.php.net/manual/en/language.operators.string.php#language.operators.string) | `.=`
+[Logical](https://www.php.net/manual/en/language.operators.logical.php#language.operators.logical) | `&&`, `\|\|`, `and`, `or`, `xor`
 
 ### Ternary operator
 The ternary operator is a shorthand replacement for a simple if/else statement, and accepts three (or optionally two) values.
