@@ -152,7 +152,7 @@
 
 ---
 
-:information_source: **For a detailed guide to our CSS ordering and grouping standards, see [[CSS: Declaration Order|Coding Standards: CSS: Declaration Order]].**
+:information_source: **For a detailed guide to our CSS ordering and grouping standards, see [[CSS: Declaration Order|Coding Standards: CSS Declaration Order]].**
 
 ---
 
