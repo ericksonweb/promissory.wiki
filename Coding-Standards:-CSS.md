@@ -150,6 +150,8 @@
 * Structurally important (positioning and box model) declarations should be placed before others.
 * Use comments to group declarations.
 
+---
+
 :information_source: **For a detailed guide to our CSS ordering and grouping standards, see [[CSS: Declaration Order|Coding Standards: CSS: Declaration Order]].**
 
 ---
