@@ -21,6 +21,6 @@ These standards apply to all programming languages in all use cases.
 ## Language-specific Standards
 Further coding standards apply to the following languages:
 * HTML
-* CSS/SCSS
+* [[CSS|Coding Standards: CSS]]/SCSS
 * JavaScript
-* [PHP](https://github.com/ericksonweb/promissory/wiki/Coding-Standards:-PHP)
+* [[PHP|Coding Standards: PHP]]
