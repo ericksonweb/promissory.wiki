@@ -126,16 +126,21 @@
   }
   ```
   
-* For property values that require quotes, use double quotes instead of single quotes.
+* For property values that are text strings, use double quotes instead of single quotes to avoid the need to escape characters...
 
   ```
-  content: "";
-  font-family: "Arial Black", Arial, sans-serif;
+  content: "This property's value is a text string.";
   ```
   
-* For property values that do not require quotes, do not add them. For example, use `background-image: url(path/image.png)` instead of `background-image: url("path/image.png")` or `background-image: url('path/image.png')`.
+* ...otherwise, use single quotes within property values where applicable:
+
+  ```
+  background-image: url('path/image.png');
+  font-family: 'Sutro', serif;
+  ```
 
 * Avoid specifying units for zero-values. For example, use `margin: 0;` instead of `margin: 0px;`.
+* Include leading zeroes in decimal values less than 1: `0.5em` instead of `.5em`.
 * Include a space after each comma in comma-separated property or function values.
 
   ```
@@ -167,8 +172,6 @@
   ```
 
 #### Single-line Comments
-* Single-line comments must fit entirely on one line (less than 80 characters).
-* Single-line comments are written in C style, which open with `/*` and close with `*/`.
 * Single-line comments can be placed above the ruleset or group of declarations they describe...
 
   ```
@@ -192,24 +195,5 @@
   ```
   .apple {
     color: lightblue; /* This is a very unique apple! */
-  }
-  ```
-
-#### Multi-line Comments
-* Comments that require two or more lines (wrapped at 80 characters) must follow the Doxygen comment style (also called a “docblock”).
-
-  ```
-  /**
-   * Short description using Doxygen-style comment format.
-   *
-   * The first sentence of the long description starts here and continues on this
-   * line for a while finally concluding here at the end of this paragraph.
-   *
-   * The long description is ideal for more detailed explanations and
-   * documentation. It can include example HTML, URLs, or any other information
-   * that is deemed necessary or useful.
-   */
-  .apple {
-    …
   }
   ```
