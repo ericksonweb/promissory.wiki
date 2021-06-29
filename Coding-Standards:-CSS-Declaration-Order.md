@@ -17,7 +17,7 @@ content: ;
 ```
 
 ## 1. Positioning
-If there is no pseudo-content, then positioning declarations should be added first, since they can remove an element from the normal document flow and can take precedence over some related box model styles.
+If there is no pseudo-content, then positioning declarations should be added first, since they can remove the targeted element from the normal document flow and can take precedence over some related box model styles.
 
 ```
 /* Positioning */
@@ -38,7 +38,7 @@ order: ;
 ```
 
 ## 2. Box model
-Box model declarations should always follow positioning, since they dictate an element's dimensions, behavior, and interaction with other elements. The order of declarations below is based on the `box-sizing` declaration value being set to `border-box`, whereas the default value is `content-box`.
+Box model declarations should always follow positioning, since they dictate the targeted element's dimensions, behavior, and interaction with other elements. The order of declarations below is based on the `box-sizing` declaration value being set to `border-box`, whereas the default value is `content-box`.
 
 ```
 /* Box model */
@@ -184,6 +184,8 @@ color: ;
 ```
 
 ## 6. Transition and Animation
+After initial positioning, sizing and visual styling values are established, they can be altered or animated to new values.
+
 ```
 /* Transition */
 transition: ;
@@ -205,6 +207,8 @@ animation-play-state: ;
 ```
 
 ## 7. Miscellaneous
+Additional declarations that do not directly affect the targeted element itself.
+
 ```
 /* Miscellaneous */
 cursor: ;
