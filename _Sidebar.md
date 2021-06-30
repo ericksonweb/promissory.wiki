@@ -1,7 +1,7 @@
 ### **[[Promissory Development|Home]]**
 
 **[[Coding Standards|Coding Standards]]**
-* HTML
+* [[HTML|Coding Standards: HTML]]
 * [[CSS|Coding Standards: CSS]]
   * [[Declaration Order|Coding Standards: CSS Declaration Order]]
 * [[SCSS|Coding Standards: SCSS]]

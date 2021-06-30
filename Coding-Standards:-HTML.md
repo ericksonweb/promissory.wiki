@@ -1,38 +1,42 @@
-**NOTE:** The HTML coding standards detailed on this page apply to <abbr title="Erickson Senior Living">ESL</abbr> websites and other browser-based web properties. Please read [[Coding Standards: HTML Email]] for alternate coding standards which address the many idiosyncrasies to consider when developing HTML emails.
+## Document Structure and Ordering
+The basic required structure of a complete HTML document is as follows. Items declared in comments `<!-- -->` are placeholders for optional content. Partials, snippets or other HTML code fragments are exempt from following this structure.
 
----
+* Use the HTML5 doctype.
+* Character encoding should be set to `utf-8`.
+* Always include the `viewport` meta tag to ensure mobile-friendliness.
 
-## Formatting
-The elements **required** in an HTML file are as follows:
-
-1. **Doctype** &mdash; always use HTML5: `<!DOCTYPE html>`
-2. **html**
-
-* The basic structure of your HTML should be as follows:
-
-  ```html
-  <!DOCTYPE html>
-  <html lang="en" dir="ltr">
-    <head>
-      <meta charset="utf-8">
-      <title></title>
-    </head>
-    <body>
-    </body>
-  </html>
-  ```
-
----
+```html
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title></title>
+    <meta name="description" content="">
+    
+    <!-- additional <meta> tags -->
+    
+    <!-- <link> tags -->
+    
+    <!-- <meta> open graph and social media tags -->
+    
+    <!-- <script> tags required before page load -->
+  </head>
+  <body>
+    <!-- page content -->
+    
+    <!-- <script> tags not required before page load -->
+  </body>
+</html>
+```
 
 ## Accessibility and Semantics
 ESL's core audience is an age group with an increased likelihood of physical or cognitive limitations. As such, it is vitally important for us to embrace standards that will enable the largest number of people to easily access and navigate our web properties.
 
-* Accessibility (often abbreviated to "a11y" &mdash; "a" then 11 characters then "y") means enabling as many people as possible to use websites, even when those people's abilities are limited in some way.
+* Accessibility (often abbreviated to "a11y" &mdash; "a" then 11 characters then "y") means enabling as many people as possible to use a website, even if their abilities are limited in some way.
 * Semantics refers to the *purpose or meaning* of a piece of code — i.e. "what role does that HTML element have?" (rather than "what does it look like?").
 
 Accessibility and semantics go hand-in-hand to ensure that our web presence can reach the widest audience possible.
-
----
 
 ## Comments
 * HTML comments open with `<!--` and close with `-->`.

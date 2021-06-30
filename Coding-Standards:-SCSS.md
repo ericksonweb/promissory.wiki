@@ -60,7 +60,7 @@ SCSS rulesets can contain additional code such as variables, mixins, nested sele
   ```
 
 ## Comments
-* SCSS-specific comments **will not be compiled** into the final output. When commenting SCSS-specific code, use C++-style comments (`//`) instead of a C-style block.
+* SCSS-specific comments **will not be compiled** into the final CSS. When commenting SCSS-specific code, use C++-style comments (`//`) instead of a C-style block.
 
   ```scss
   // This comment describes the '.apple' ruleset below.

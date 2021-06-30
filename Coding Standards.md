@@ -22,7 +22,7 @@ These standards apply to all programming languages in all use cases.
 
 ## Language-specific Standards
 Further coding standards apply to the following languages:
-* HTML
+* [[HTML|Coding Standards: HTML]]
 * [[CSS|Coding Standards: CSS]]
 * [[SCSS|Coding Standards: SCSS]]
 * JavaScript
