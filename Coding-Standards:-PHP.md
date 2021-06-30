@@ -17,7 +17,8 @@ Control structures include `if`, `elseif`<sup>[1]</sup>, `else`, `for`, `foreach
 * The opening curly brace `{` should be on the same line as the opening statement, preceded by one space: ` {`
 * The closing curly brace `}` should be on a line by itself and indented to the same level as the opening statement.
 
-  ```
+  ```php
+  <?php
   if (expr1) {
     result1;
   }
@@ -27,6 +28,7 @@ Control structures include `if`, `elseif`<sup>[1]</sup>, `else`, `for`, `foreach
   else {
     default;
   }
+  ?>
   ```
 
 ### Colon Syntax
@@ -82,31 +84,35 @@ Type | Operator
 The ternary operator is a shorthand replacement for a simple if/else statement, and accepts three (or optionally two) values.
 
 #### With three values:
-```
-expr1 ? expr2 : expr3;
+```php
+<?php expr1 ? expr2 : expr3; ?>
 ```
 ...is the same as:
-```
+```php
+<?php
 if (expr1) {
   expr2;
 }
 else {
   expr3;
 }
+?>
 ```
 
 #### With two values:
-```
-expr1 ?: expr2;
+```php
+<?php expr1 ?: expr2; ?>
 ```
 ..is the same as:
-```
+```php
+<?php
 if (expr1) {
   return expr1;
 }
 else {
   return expr2;
 }
+?>
 ```
 
 ---
@@ -117,8 +123,10 @@ else {
 ### Single-line Comments
 * Single-line comments must fit entirely on one line (less than 80 characters).
 
-  ```
+  ```php
+  <?php
   /* This is a single-line comment. It is no longer than 80 characters. */
+  ?>
   ```
 
 ### Multi-line Comments
@@ -129,7 +137,8 @@ Comments that require two or more lines are written in a "docblock" format.
 * Each line of the comment body begins with an asterisk (`*`) aligned to the first asterisk in the opener, followed by a space.
 * Lines should not be longer than 80 characters total, including asterisks.
 
-  ```
+  ```php
+  <?php
   /**
    * The first sentence of the long description starts here and continues on this
    * line for a while finally concluding here at the end of this paragraph.
@@ -142,4 +151,5 @@ Comments that require two or more lines are written in a "docblock" format.
   if ($variable == 'var') {
     …
   }
+  ?>
   ```
