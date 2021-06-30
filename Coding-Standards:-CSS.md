@@ -24,7 +24,7 @@
 
 * Declarations should be indented one level relative to their selector.
 
-  ```
+  ```css
   selector {
     property: value;
   }
@@ -32,7 +32,7 @@
 
 * Rulesets within a media block or a media query should be indented one level relative to the `@media` statement.
 
-  ```
+  ```css
   @media screen {
     selector {
       property: value;
@@ -45,7 +45,7 @@
 * Do not separate logically related rulesets with a blank line.
 * If rulesets are not logically related to one another, add a blank line and a comment describing the next ruleset.
 
-  ```
+  ```css
   /**
    * This comment describes the '.apple' ruleset and its logically related 
    * rulesets below.
@@ -81,7 +81,7 @@
 * The opening brace (`{`) of a ruleset’s declaration block should be on the same line as the selector (or the same line as the last selector in a group of selectors.) The opening brace should be preceded by a single space.
 * Place the closing brace (`}`) of a ruleset in the same column as the first character in the selector of the ruleset.
 
-  ```
+  ```css
   .apple,
   .orange {
     counter-reset: section;
@@ -91,14 +91,14 @@
 
 * Rulesets containing a single declaration can use a single-line format. In this case, include a space after the opening curly brace and before the closing curly brace.
 
-  ```
+  ```css
   .apple { width: 10%; }
   ```
 
 ### Selectors
 * Use double quotes for attribute values in selectors.
 
-  ```
+  ```css
   input[type="checkbox"]
   ```
 
@@ -115,7 +115,7 @@
 * When using hex values for colors, use lowercase letters and, when applicable, use shorthand syntax. For example, use `#aaa` instead of `#aaaaaa`.
 * Long, comma-separated property values&mdash;such as collections of gradients or shadows&mdash;can be arranged across multiple lines in an effort to improve readability and produce more useful diffs. In these cases, each comma-separated value should be indented one level relative to the property.
 
-  ```
+  ```css
   .apple {
     background-image:
       linear-gradient(#fff, #ccc),
@@ -162,19 +162,21 @@
 ---
 
 ## Comments
+* CSS comments are written in **C-style**, which open with `/*` and close with `*/`.
 * Comments should be indented to the same level as the ruleset or declaration they describe.
 
-  ```
+  ```css
   /* This comment describes the '.apple' ruleset below. */
   .apple {
     color: red;
   }
   ```
 
-#### Single-line Comments
-* Single-line comments can be placed above the ruleset or group of declarations they describe...
+### Single-line Comments
+* Must fit entirely on one line (less than 80 characters).
+* Can be placed above the ruleset or group of declarations they describe...
 
-  ```
+  ```css
   /* This comment describes the '.apple' ruleset below. */
   .apple {
     /* Positioning declarations */
@@ -190,10 +192,34 @@
   }
   ```
   
-* ...or, when describing a single declaration within a ruleset, place the comment inline with the declaration.
+* ...or, when describing a single declaration within a ruleset, place the comment inline with the declaration&mdash;as long as the entire line (declaration + comment) does not exceed 80 characters.
 
-  ```
+  ```css
   .apple {
     color: lightblue; /* This is a very unique apple! */
+  }
+  ```
+
+### Multi-line Comments
+Comments that require two or more lines are written in a "docblock" format.
+
+* Include two asterisks in the opener (`/**`).
+* The opener and closer are placed on their own lines.
+* Each line of the comment body begins with an asterisk (`*`) aligned to the first asterisk in the opener, followed by a space.
+* Lines should not be longer than 80 characters total, including asterisks.
+
+  ```css
+  /**
+   * Short description using Doxygen-style comment format.
+   *
+   * The first sentence of the long description starts here and continues on this
+   * line for a while finally concluding here at the end of this paragraph.
+   *
+   * The long description is ideal for more detailed explanations and
+   * documentation. It can include example HTML, URLs, or any other information
+   * that is deemed necessary or useful.
+   */
+  .apple {
+    …
   }
   ```

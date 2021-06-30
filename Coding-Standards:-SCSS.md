@@ -3,37 +3,6 @@ As a CSS preprocessor, the majority of the [[CSS Coding Standards|Coding Standar
 These standards assume familiarity with [SCSS language](https://sass-lang.com/documentation).
 
 ---
-## Declaration Order and Grouping
-SCSS rulesets can contain additional code such as variables, mixins, nested selectors and others. Ordering these correctly within a ruleset is important to avoid conflicts. As such, the following order should be observed:
-
-1. SCSS variables local to the ruleset, followed by a blank line.
-2. Mixins that **do not** utilize `@content` blocks, followed by a blank line.
-3. Declarations local to the ruleset, followed by a blank line.
-4. Nested selectors, followed by a blank line.
-5. Mixins that **do** utilize `@content` blocks.
-
-  ```
-  .apple {
-    $seeds: 12;
-    
-    @include core;
-    @include seeds($seeds);
-    
-    display: flex;
-    color: red;
-    
-    &:hover {
-      color: green;
-    }
-    &:visited {
-      color: brown;
-    }
-    
-    @include breakpoint('small') {
-      margin: 1.5em;
-    }
-  }
-  ```
 
 ## Nested Selectors
 
@@ -41,7 +10,7 @@ SCSS allows selectors to be nested in order to more easily maintain relationship
 
 * Nested selectors should be indented by one level and preceded by a blank line.
 
-  ```
+  ```scss
   .apple {
     font-weight: bold;
     
@@ -53,12 +22,47 @@ SCSS allows selectors to be nested in order to more easily maintain relationship
 
 * Do not nest selectors more than three levels deep at maximum. If you find the need for more deeply nested selectors, explore an alternate solution.
 
----
+## Declaration Order and Grouping
+SCSS rulesets can contain additional code such as variables, mixins, nested selectors and others. Ordering these correctly within a ruleset is important to avoid conflicts. As such, the following order should be observed:
+
+1. SCSS variables local to the ruleset, followed by a blank line.
+2. Mixins that **do not** utilize `@content` blocks, followed by a blank line.
+3. Declarations local to the ruleset, followed by a blank line.
+4. Nested selectors, followed by a blank line.
+5. Mixins that **do** utilize `@content` blocks.
+
+  ```scss
+  .apple {
+    // Variables
+    $seeds: 12;
+    
+    // Mixins without @content
+    @include core;
+    @include seeds($seeds);
+    
+    // Local declarations
+    display: flex;
+    color: red;
+    
+    // Nested selectors
+    &:hover {
+      color: green;
+    }
+    &:visited {
+      color: brown;
+    }
+    
+    // Mixins with @content
+    @include breakpoint('small') {
+      margin: 1.5em;
+    }
+  }
+  ```
 
 ## Comments
 * SCSS-specific comments **will not be compiled** into the final output. When commenting SCSS-specific code, use C++-style comments (`//`) instead of a C-style block.
 
-  ```
+  ```scss
   // This comment describes the '.apple' ruleset below.
   $color: red;
   .apple {
