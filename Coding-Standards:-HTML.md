@@ -33,13 +33,22 @@ The `<head>` element (also called the "head tag" &mdash; and not to be confused 
   <meta charset="utf-8"> <!-- [1] --->
   <meta name="viewport" content="width=device-width, initial-scale=1"> <!-- [2] -->
   
-  <!-- Set the document's title -->
-  <title></title>
-  
-  <!-- If needed, set the base URL for all relative paths within the document -->
+  <!-- Set the base URL for all relative paths within the document. -->
   <base href="https://example.com/page">
   
-  <!-- Add critical path or other inline CSS -->
+  <!--
+    Load 'async' JavaScript(s) to begin the loading process ASAP.
+    
+    All JavaScript should be loaded from an external file, not inserted inline, 
+    to allow for the use of attributes that prevent parser-blocking.
+    
+    Use the 'async' attribute to load critical JavaScript that needs 
+    to run *before* the entire HTML page has been parsed (analytics tracking, 
+    for example).
+  -->
+  <script async src="async.js"></script>
+  
+  <!-- Add critical path or other inline CSS. -->
   <style>
     …
   </style>
@@ -70,35 +79,32 @@ The `<head>` element (also called the "head tag" &mdash; and not to be confused 
   <link rel="preload" href="/path/to/my.css" as="style" media="print" onload="this.media='all'; this.rel='stylesheet'; this.onload=null;">
   <noscript><link rel="stylesheet" href="/path/to/my.css"></noscript>
   
-  <!-- Additional <link rel="preload"> elements -->
+  <!-- Additional <link rel="preload"> elements. -->
   <link rel="preload" … >
 
-  <!-- Additional <link> elements; i.e. icons, canonical URL, etc. -->
-  <link … >
+  <!-- Set the document's title. -->
+  <title></title>
   
-  <!-- Set the description <meta> element -->
+  <!-- Set the description <meta> element. -->
   <meta name="description" content="">
   
   <!-- Additional <meta> elements; i.e. Open Graph, social media, etc. -->
   <meta … >
   
+  <!-- Additional <link> elements; i.e. icons, canonical URL, etc. -->
+  <link … >
+  
   <!--
-    All JavaScript should be loaded from an external file, not inserted inline.
-    This allows for use of 'async' and 'defer' attributes which prevent
-    parser-blocking.
+    Load 'defer' JavaScript(s).
     
-    [1] Use the 'async' attribute to load critical JavaScript which needs to 
-        run *before* the entire HTML page has been parsed (analytics tracking,
-        for example).
-    [2] Use the 'defer' attribute to load JavaScript which requires the entire 
-        HTML page to be parsed before running. The has the same effect as placing
-        the script before the closing </body> tag.
+    All JavaScript should be loaded from an external file, not inserted 
+    inline, to allow for the use of attributes that prevent parser-blocking.
+    
+    Use the 'defer' attribute to load JavaScript that requires the entire 
+    HTML page to be parsed before running. This has the same functional effect 
+    as placing the script before the closing </body> tag, but begins loading 
+    the script sooner.
   -->
-  
-  <!-- [1] Load async JavaScript(s) -->
-  <script async src="async.js"></script>
-  
-  <!-- [2] Load defer JavaScript(s) -->
   <script defer src="defer.js"></script>
   
 </head>
@@ -114,7 +120,7 @@ Accessibility and semantics go hand-in-hand to ensure that our web presence can 
 
 ---
 
-:information_source: **For a detailed guide to our accessibility and semantics standards, see [[HTML: Accessibility and Semantics|HTML: Accessibility and Semantics]].**
+:information_source: **For a detailed guide to our accessibility and semantics standards, see [[HTML: Accessibility and Semantics|Coding Standards: HTML Accessibility and Semantics]].**
 
 ---
 
