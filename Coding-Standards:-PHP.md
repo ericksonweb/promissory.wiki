@@ -124,9 +124,7 @@ else {
 * Single-line comments must fit entirely on one line (less than 80 characters).
 
   ```php
-  <?php
-  /* This is a single-line comment. It is no longer than 80 characters. */
-  ?>
+  <?php /* This is a single-line comment. It's no longer than 80 characters. */ ?>
   ```
 
 ### Multi-line Comments
