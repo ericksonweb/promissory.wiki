@@ -1,9 +1,5 @@
 ## Document Structure and Ordering
-The basic required structure of a complete HTML document is as follows. Items declared in comments `<!-- -->` are placeholders for optional content. Partials, snippets or other HTML code fragments are exempt from following this structure.
-
-* Use the HTML5 doctype.
-* Character encoding should be set to `utf-8`.
-* Always include the `viewport` meta tag to ensure mobile-friendliness.
+The basic required structure of a complete HTML document is as follows:
 
 ```html
 <!DOCTYPE html>
@@ -12,22 +8,100 @@ The basic required structure of a complete HTML document is as follows. Items de
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title></title>
-    <meta name="description" content="">
-    
-    <!-- additional <meta> tags -->
-    
-    <!-- <link> tags -->
-    
-    <!-- <meta> open graph and social media tags -->
-    
-    <!-- <script> tags required before page load -->
   </head>
   <body>
-    <!-- page content -->
-    
-    <!-- <script> tags not required before page load -->
   </body>
 </html>
+```
+
+### \<head\> Structure and Ordering
+The `<head>` element (also called the "head tag" &mdash; and not to be confused with with the `<header>` element) contains information and configuration about the page being viewed. To ensure consistent rendering of the page in any context, the following structure and ordering of elements in the `<head>` tag should be followed as closely as possible.
+
+**Note:** Comments and blank lines shown below are for documentation purposes only and should not typically be included in production code.
+
+```html
+<head>
+  <!--
+    The following 2 meta elements *must* come first in the <head> to 
+    consistently ensure proper document rendering. Any other head elements 
+    should come *after* these tags.
+    
+    [1] Sets the character encoding of the page so that all characters within 
+        the standard UTF-8 space (such as emoji) are rendered correctly.
+    [2] Sets viewport behavior for mobile devices.
+  -->
+  <meta charset="utf-8"> <!-- [1] --->
+  <meta name="viewport" content="width=device-width, initial-scale=1"> <!-- [2] -->
+  
+  <!-- Set the document's title -->
+  <title></title>
+  
+  <!-- If needed, set the base URL for all relative paths within the document -->
+  <base href="https://example.com/page">
+  
+  <!-- Critical path or other inline CSS -->
+  <style>
+    …
+  </style>
+  
+  <!--
+    Link to non-critical CSS to begin the asynchronous loading process ASAP.
+    
+    This is not the standard way of loading CSS. This method allows stylesheets
+    to load asynchronously without render-blocking the entire page.
+    
+    Here's how it works:
+
+    - <link rel="preload" as="style"> requests the stylesheet asynchronously. 
+      
+    - The 'onload' attribute in the link allows the CSS to be processed when it 
+      finishes loading.
+      
+    - "nulling" the onload handler once it is used helps some browsers avoid 
+      re-calling the handler upon switching the 'rel' attribute.
+      
+    - The reference to the stylesheet inside of a <noscript> element works as a 
+      fallback for browsers that don't execute JavaScript.
+    
+    See: https://www.filamentgroup.com/lab/load-css-simpler/
+    
+    The two lines of code below should be repeated for each stylesheet.
+  -->
+  <link rel="preload" href="/path/to/my.css" as="style" media="print" onload="this.media='all'; this.rel='stylesheet'; this.onload=null;">
+  <noscript><link rel="stylesheet" href="/path/to/my.css"></noscript>
+  
+  <!-- Additional <link rel="preload"> elements -->
+  <link rel="preload" … >
+
+  <!-- Additional <link> elements; i.e. icons, canonical URL, etc. -->
+  <link … >
+  
+  <!-- Description <meta> element -->
+  <meta name="description" content="">
+  
+  <!-- Additional <meta> elements; i.e. Open Graph, social media, etc. -->
+  <meta … >
+  
+  <!--
+    All JavaScript should be loaded from an external file, not inserted inline.
+    This allows for use of 'async' and 'defer' attributes which prevent
+    parser-blocking.
+    
+    [1] Use the 'async' attribute to load critical JavaScript which needs to 
+        run *before* the entire HTML page has been parsed (analytics tracking,
+        for example).
+    [2] Use the 'defer' attribute to load JavaScript which requires the entire 
+        HTML page to be parsed before running. The has the same effect as placing
+        the script before the closing </body> tag.
+  -->
+  
+  <!-- [1] Load async JavaScript(s) -->
+  <script async src="async.js"></script>
+  
+  <!-- [2] Load defer JavaScript(s) -->
+  <script defer src="defer.js"></script>
+  
+</head>
 ```
 
 ## Accessibility and Semantics
