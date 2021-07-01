@@ -17,7 +17,7 @@ The basic required structure of a complete HTML document is as follows:
 ### \<head\> Structure and Ordering
 The `<head>` element (also called the "head tag" &mdash; and not to be confused with with the `<header>` element) contains information and configuration about the page being viewed. To ensure consistent rendering of the page in any context, the following structure and ordering of elements in the `<head>` tag should be followed as closely as possible.
 
-**Note:** Comments and blank lines shown below are for documentation purposes only and should not typically be included in production code.
+> **Note:** Comments and blank lines shown below are for documentation purposes only and should not typically be included in production code.
 
 ```html
 <head>

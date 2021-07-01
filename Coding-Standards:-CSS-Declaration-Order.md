@@ -5,9 +5,7 @@ In general, declarations are ordered by:
 * An "outside-in" reading of the box model.
 * The order used in shorthand properties; i.e. `top`, `right`, `bottom`, `left`
 
-**Note:** Blank lines shown between the declarations below are for readability purposes only and should not typically be included in production code.
-
----
+> **Note:** Blank lines shown between the declarations below are for readability purposes only and should not typically be included in production code.
 
 ## a. Pseudo-content
 The `content` declaration can be used to inject content into a pseudo-element. In rare cases when `content` is used, it should be the first declaration in the ruleset.
