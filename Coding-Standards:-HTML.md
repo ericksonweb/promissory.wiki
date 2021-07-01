@@ -26,9 +26,9 @@ The `<head>` element (also called the "head tag" &mdash; and not to be confused 
     consistently ensure proper document rendering. Any other head elements 
     should come *after* these tags.
     
-    [1] Sets the character encoding of the page so that all characters within 
+    [1] Set the character encoding of the page so that all characters within 
         the standard UTF-8 space (such as emoji) are rendered correctly.
-    [2] Sets viewport behavior for mobile devices.
+    [2] Set viewport behavior for mobile devices.
   -->
   <meta charset="utf-8"> <!-- [1] --->
   <meta name="viewport" content="width=device-width, initial-scale=1"> <!-- [2] -->
@@ -39,7 +39,7 @@ The `<head>` element (also called the "head tag" &mdash; and not to be confused 
   <!-- If needed, set the base URL for all relative paths within the document -->
   <base href="https://example.com/page">
   
-  <!-- Critical path or other inline CSS -->
+  <!-- Add critical path or other inline CSS -->
   <style>
     …
   </style>
@@ -76,7 +76,7 @@ The `<head>` element (also called the "head tag" &mdash; and not to be confused 
   <!-- Additional <link> elements; i.e. icons, canonical URL, etc. -->
   <link … >
   
-  <!-- Description <meta> element -->
+  <!-- Set the description <meta> element -->
   <meta name="description" content="">
   
   <!-- Additional <meta> elements; i.e. Open Graph, social media, etc. -->
