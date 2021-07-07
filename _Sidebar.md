@@ -2,7 +2,7 @@
 
 **[[Coding Standards|Coding Standards]]**
 * [[HTML|Coding Standards: HTML]]
-  * [[Accessibility and Semantics|Coding Standards: HTML Accessibility and Semantics]]
+  * [[Accessibility|Coding Standards: HTML Accessibility]]
 * [[CSS|Coding Standards: CSS]]
   * [[Declaration Order|Coding Standards: CSS Declaration Order]]
 * [[SCSS|Coding Standards: SCSS]]

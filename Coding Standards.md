@@ -8,7 +8,7 @@ Drupal is the CMS platform of choice for <abbr title="Erickson Senior Living">ES
 These standards apply to all programming languages in all use cases.
 
 ### Whitespace and Formatting
-*	Use **2 spaces** for each level of indentation.
+* Use **2 spaces** for each level of indentation.
     * Do not use tabs for indentation. Using tabs can lead to inconsistent display of the source code in different editors.
 * In general, lines of code should be **no longer than 80 characters**, but exceptions are allowed if absolutely necessary.
 * Lines should have **no trailing whitespace at the end**.
