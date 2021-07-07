@@ -1,4 +1,4 @@
-**Accessibility** (often abbreviated to "a11y" &mdash; "a" then 11 characters then "y") is the practice of making websites that are usable by as many people as possible &mdash; not only people with disabilities, but others such as those using mobile devices, or those with slow network connections. Correct use of things like `alt` tags, WAI-ARIA attributes, image optimization and color contrast can help ensure our web properties are accessible to the widest range of users possible.
+**Accessibility** (often abbreviated to "a11y" &mdash; "a" then 11 characters then "y") is the practice of making websites that are usable by as many people as possible &mdash; not only people with disabilities, but others such as those using mobile devices, or those with slow network connections. Correct use of things like semantic HTML, `alt` tags, WAI-ARIA attributes and color contrast can help ensure our web properties are accessible to the widest range of users possible.
 
 ---
 
@@ -120,59 +120,52 @@ Inline semantic elements define the meaning or function of a word, line, or any 
 </tr>
 </table>
 
-### Structure and Ordering
-
-```
-<header>
-  <img class="logo header__logo">
-  <nav class="header__nav">
-    <ul>
-      <li>Page 1</li>
-      <li>Page 2</li>
-      <li>Page 3</li>
-    </ul>
-  </nav>
-</header>
-<main>
-  <h1></h1>
-  <h2></h2>
-  <section>
-    <h3></h3>
-    <p></p>
-    <aside></aside>
-  </section>
-  <section>
-    <h3></h3>
-    <p></p>
-  </section>
-  <section class="recent-blogs">
-    <article>
-      <header>
-        <h1></h1>
-        <h2></h2>
-      </header>
-      <p></p>
-      <footer></foooter>
-    </article>
-    <article>
-      <header>
-        <h1></h1>
-        <h2></h2>
-      </header>
-      <p></p>
-      <footer></footer>
-    </article>
-  </section>
-</main>
-<footer>
-  <img class="logo footer__logo">
-  <nav></nav>
-</footer>
-```
-
 ---
 
 ## Image 'alt' Attribute
+
+Adding alternative ("alt") text to images is a tenet of web accessibility. Visually impaired users using screen readers will be able to read an `alt` attribute to better understand the content shown in the image. Alt text also enables search engine crawlers an added opportunity to index site content, increasing SEO benefits.
+
+1. **Describe the image as specifically as possible.** &mdash; Alt text is, first and foremost, designed to provide text explanations of images for users who are unable to see them. If an image truly doesn't convey any meaning/value and is just there for design purposes, it should live within the CSS, not HTML.
+2. **Keep it (relatively) short.** &mdash; The most popular screen readers cut off alt text at around 125 characters, so it's advisable to keep it to that character count or less.
+3. **Use your keywords...** &mdash; Alt text provides you another opportunity to include your target keyword on a page, and thus another opportunity to signal to search engines that your page is highly relevant to a particular search query. While your first priority should be describing and providing context to the image, if it makes sense to do so, include your keyword in the alt text of at least one image on the page.
+4. **..but avoid keyword stuffing.** &mdash; Focus on writing descriptive alt text that provides context to the image and if possible, includes your target keyword, and leave it at that.
+5. **Don't use images as text.** &mdash; This is less of an alt text-specific best practice and more of a general SEO-friendly web development tenet. Because search engines can't read text within your images, you should avoid using images in place of words. If you must do so, explain what your photo says within your alt text.
+6. **Don't include "image of," "picture of," etc. in your alt text.** &mdash; It's already assumed your alt text is referring to an image, so there's no need to specify it.
+
+<table>
+<tr>
+<td rowspan="3" width="327"><img src="https://preppykitchen.com/wp-content/uploads/2019/08/Pancakes-recipe-1200.jpg" width="300" alt="A stack of pancakes with syrup and a pat of butter on top."></td>
+<td>
+<p>
+<b>Okay:</b><br>
+<code>
+&lt;img src="https://preppykitchen.com/wp-content/uploads/2019/08/Pancakes-recipe-1200.jpg" width="200" alt="pancakes"&gt;
+</code>
+</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>
+<b>Better:</b><br>
+<code>
+&lt;img src="https://preppykitchen.com/wp-content/uploads/2019/08/Pancakes-recipe-1200.jpg" width="200" alt="A stack of pancakes."&gt;
+</code>
+</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>
+<b>Best:</b><br>
+<code>
+&lt;img src="https://preppykitchen.com/wp-content/uploads/2019/08/Pancakes-recipe-1200.jpg" width="200" alt="A stack of pancakes with syrup and a pat of butter on top."&gt;
+</code>
+</p>
+</td>
+</tr>
+</table>
 
 ## Image Optimization
 
