@@ -48,7 +48,7 @@ For templates or other files that mix both PHP and HTML, an alternate control st
   <?php endforeach; ?>
   ```
 
-**Note:** Mixing syntaxes (curly braces + colons) in the same control structure code block is **not supported**. Different control structure blocks in the same file *can* use different syntaxes, but in order to maintain consistency it is **not recommended**.
+> **Note:** Mixing syntaxes (curly braces + colons) in the same control structure code block is **not supported**. Different control structure blocks in the same file *can* use different syntaxes, but in order to maintain consistency it is **not recommended**.
 
 ---
 
@@ -151,3 +151,5 @@ Comments that require two or more lines are written in a "docblock" format.
   }
   ?>
   ```
+
+---

@@ -76,3 +76,5 @@ SCSS rulesets can contain additional code such as variables, mixins, nested sele
     color: $color;
   }
   ```
+
+---

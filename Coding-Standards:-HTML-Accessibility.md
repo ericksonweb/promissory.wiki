@@ -7,7 +7,7 @@
 
 Using semantic elements is one of the main ways to achieve accessibility. HTML provides us with semantic elements which aim to precisely describe the content they contain. It is important to understand the inherent semantics of the elements you’re using and to use those elements correctly. Not only does semantic HTML improve accessibility, it also enhances a site's SEO.
 
-**NOTE:** When using semantic HTML elements, keep in mind that the semantic meaning of an element is in relation to its nearest *parent* element.
+> **Note:** When using semantic HTML elements, keep in mind that the semantic meaning of an element is in relation to its nearest *parent* element.
 
 ### Sectioning Elements
 Sectioning elements define an HTML page's document "outline," which is how screen readers and search engines view the hierarchy of the content on the page.
@@ -47,7 +47,7 @@ Sectioning elements define an HTML page's document "outline," which is how scree
 </tr>
 <tr>
 <td colspan="2">
-<p><b>NOTE:</b> Depending on the context of the page, <code>&lt;section&gt;</code> and <code>&lt;article&gt;</code> elements can be nested interchangeably. For example, a <code>&lt;section&gt;</code> of a page could contain several unique <code>&lt;article&gt;</code> elements. Conversely, a single <code>&lt;article&gt;</code> could be divided into several <code>&lt;section&gt;</code> elements.</p>
+<blockquote><b>Note:</b> Depending on the context of the page, <code>&lt;section&gt;</code> and <code>&lt;article&gt;</code> elements can be nested interchangeably. For example, a <code>&lt;section&gt;</code> of a page could contain several unique <code>&lt;article&gt;</code> elements. Conversely, a single <code>&lt;article&gt;</code> could be divided into several <code>&lt;section&gt;</code> elements.</blockquote>
 </td>
 </tr>
 <tr>
@@ -138,7 +138,7 @@ An ARIA `role` attribute is added via a `role=[role type]` HTML attribute &mdash
 <form role="search">
 ```
 
-:information_source: **For more information, see the [full list of ARIA roles](https://www.w3.org/TR/wai-aria-1.1/#role_definitions).**
+> :information_source: **For more information, see the [full list of ARIA roles](https://www.w3.org/TR/wai-aria-1.1/#role_definitions).**
 
 ### Properties and States
 **Properties** are attributes which are set once per element and do not change, whereas **states** define the current *condition* of an element and can be dynamically updated (usually via JavaScript).
@@ -150,14 +150,12 @@ ARIA properties and states are added via an `aria-[token]=[value]` HTML attribut
 <input type="text" aria-required="true">
 ```
 
-or
-
 <b>State</b>
 ```html
 <input type="checkbox" value="macaroni" aria-checked="true">
 ```
 
-:information_source: **For more information, see the [full list of ARIA properties and states](https://www.w3.org/TR/wai-aria-1.1/#state_prop_values).**
+> :information_source: **For more information, see the [full list of ARIA properties and states](https://www.w3.org/TR/wai-aria-1.1/#state_prop_values).**
 
 ---
 
@@ -217,6 +215,8 @@ Adding alternative ("alt") text to images is a tenet of web accessibility. Visua
 <p>A contrast ratio of <b>4.5:1</b> is the minimum <a href="https://www.w3.org/WAI/standards-guidelines/wcag/">Web Content Accessibility Guideline (<abbr title="Web Content Accessibility Guideline">WCAG</abbr>)</a> 2 standard for regular sized text. The level to which a pair of colors are contrasted is measured with a grade system, known as "levels of conformance". The highest attainable grade is AAA, which requires a <b>7:1</b> contrast ratio.</p>
 <p>W3C states that because it is not always possible to reach the AAA level of conformance across entire sites, the goal is to get the highest level in crucial areas across a site, such as headlines and body text.</p>
 </td>
-<td width="250"><img src="https://mycommonaccess.com/admin/fm/source/3846_adotlabs2/color-wheel-vector-clipart.png" width="250"></td>
+<td width="277"><img src="https://mycommonaccess.com/admin/fm/source/3846_adotlabs2/color-wheel-vector-clipart.png" width="250"></td>
 </tr>
 </table>
+
+---

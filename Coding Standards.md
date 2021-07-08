@@ -27,3 +27,5 @@ Further coding standards apply to the following languages:
 * [[SCSS|Coding Standards: SCSS]]
 * JavaScript
 * [[PHP|Coding Standards: PHP]]
+
+---
