@@ -1,4 +1,4 @@
-**Accessibility** (often abbreviated to "a11y" &mdash; "a" then 11 characters then "y") is the practice of making websites that are usable by as many people as possible &mdash; not only people with disabilities, but others such as those using mobile devices, or those with slow network connections. Correct use of things like semantic HTML, `alt` tags, WAI-ARIA attributes and color contrast can help ensure our web properties are accessible to the widest range of users possible.
+**Accessibility** (often abbreviated to "a11y" &mdash; "a" then 11 characters then "y") is the practice of making websites that are usable by as many people as possible &mdash; not only people with disabilities, but others such as those using mobile devices, or those with slow network connections. Correct use of things like semantic HTML, ARIA attributes, image `alt` tags and color contrast can help ensure our web properties are accessible to the widest range of users possible.
 
 ---
 
@@ -122,15 +122,54 @@ Inline semantic elements define the meaning or function of a word, line, or any 
 
 ---
 
+## ARIA
+<abbr title="Accessible Rich Internet Applications">ARIA</abbr> (<dfn>Accessible Rich Internet Applications</dfn>) is a set of HTML attributes that can be applied to elements to provide additional semantics and improve accessibility when using a screen reader.
+
+HTML semantic elements should be used first whenever possible, but ARIA is useful when certain design patterns or interactions make it impossible to do so. For example, a complex tab-based interface has no semantic equivalent with HTML, but a `role="tablist"` attribute can be added to an element to provide this detail to screen readers, and can also be useful for selecting elements via CSS.
+
+There are three types of ARIA attributes: **Roles**, **Properties** and **States**.
+
+### Roles
+Roles define what an element is or does. Many ARIA roles duplicate the intrinsic semantic value of HTML sectioning elements and are not necessary when using semantic HTML &mdash; however, other roles describe different page structures that provide additional context to semantic elements.
+
+An ARIA `role` attribute is added via a `role=[role type]` HTML attribute &mdash; for example:
+
+```html
+<form role="search">
+```
+
+:information_source: **For more information, see the [full list of ARIA roles](https://www.w3.org/TR/wai-aria-1.1/#role_definitions).**
+
+### Properties and States
+**Properties** are attributes which are set once per element and do not change, whereas **states** define the current *condition* of an element and can be dynamically updated (usually via JavaScript).
+
+ARIA properties and states are added via an `aria-[token]=[value]` HTML attribute &mdash; for example:
+
+<b>Property</b>
+```html
+<input type="text" aria-required="true">
+```
+
+or
+
+<b>State</b>
+```html
+<input type="checkbox" value="macaroni" aria-checked="true">
+```
+
+:information_source: **For more information, see the [full list of ARIA properties and states](https://www.w3.org/TR/wai-aria-1.1/#state_prop_values).**
+
+---
+
 ## Image 'alt' Attribute
 
 Adding alternative ("alt") text to images is a tenet of web accessibility. Visually impaired users using screen readers will be able to read an `alt` attribute to better understand the content shown in the image. Alt text also enables search engine crawlers an added opportunity to index site content, increasing SEO benefits.
 
-1. **Describe the image as specifically as possible.** &mdash; Alt text is, first and foremost, designed to provide text explanations of images for users who are unable to see them. If an image truly doesn't convey any meaning/value and is just there for design purposes, it should live within the CSS, not HTML.
-2. **Keep it (relatively) short.** &mdash; The most popular screen readers cut off alt text at around 125 characters, so it's advisable to keep it to that character count or less.
-3. **Use your keywords...** &mdash; Alt text provides you another opportunity to include your target keyword on a page, and thus another opportunity to signal to search engines that your page is highly relevant to a particular search query. While your first priority should be describing and providing context to the image, if it makes sense to do so, include your keyword in the alt text of at least one image on the page.
-4. **..but avoid keyword stuffing.** &mdash; Focus on writing descriptive alt text that provides context to the image and if possible, includes your target keyword, and leave it at that.
-5. **Don't use images as text.** &mdash; This is less of an alt text-specific best practice and more of a general SEO-friendly web development tenet. Because search engines can't read text within your images, you should avoid using images in place of words. If you must do so, explain what your photo says within your alt text.
+1. **Describe the image as specifically as possible.** &mdash; Alt text is, first and foremost, designed to provide text explanations of images for users who are unable to see them. If an image truly doesn't convey any meaning/value and is there only for decorative purposes, it should be implemented with CSS, not in HTML.
+2. **Keep it (relatively) short.** &mdash; Most screen readers cut off alt text at around 125 characters, so it's advisable to keep it to that character count or less.
+3. **Use your keywords...** &mdash; While the first priority should be describing and providing context to the image, if it makes sense to do so, include keywords in the alt text of at least one image on the page.
+4. **..but avoid keyword stuffing.** &mdash; Focus instead on writing descriptive alt text that provides context to the image and, if possible, includes your target keyword.
+5. **Don't use images as text.** &mdash; Screen readers and search engines can't read text within images, so avoid using images in place of words. If you must do so, explain what your photo says within your alt text.
 6. **Don't include "image of," "picture of," etc. in your alt text.** &mdash; It's already assumed your alt text is referring to an image, so there's no need to specify it.
 
 <table>
@@ -140,7 +179,7 @@ Adding alternative ("alt") text to images is a tenet of web accessibility. Visua
 <p>
 <b>Okay:</b><br>
 <code>
-&lt;img src="https://preppykitchen.com/wp-content/uploads/2019/08/Pancakes-recipe-1200.jpg" width="200" alt="pancakes"&gt;
+&lt;img src="https://preppykitchen.com/wp-content/uploads/2019/08/Pancakes-recipe-1200.jpg" width="300" alt="pancakes"&gt;
 </code>
 </p>
 </td>
@@ -150,7 +189,7 @@ Adding alternative ("alt") text to images is a tenet of web accessibility. Visua
 <p>
 <b>Better:</b><br>
 <code>
-&lt;img src="https://preppykitchen.com/wp-content/uploads/2019/08/Pancakes-recipe-1200.jpg" width="200" alt="A stack of pancakes."&gt;
+&lt;img src="https://preppykitchen.com/wp-content/uploads/2019/08/Pancakes-recipe-1200.jpg" width="300" alt="A stack of pancakes."&gt;
 </code>
 </p>
 </td>
@@ -160,15 +199,24 @@ Adding alternative ("alt") text to images is a tenet of web accessibility. Visua
 <p>
 <b>Best:</b><br>
 <code>
-&lt;img src="https://preppykitchen.com/wp-content/uploads/2019/08/Pancakes-recipe-1200.jpg" width="200" alt="A stack of pancakes with syrup and a pat of butter on top."&gt;
+&lt;img src="https://preppykitchen.com/wp-content/uploads/2019/08/Pancakes-recipe-1200.jpg" width="300" alt="A stack of pancakes covered with syrup and a pat of butter on top."&gt;
 </code>
 </p>
 </td>
 </tr>
 </table>
 
-## Image Optimization
-
-## WAI-ARIA
+---
 
 ## Color Contrast
+<table>
+<tr>
+<td valign="top">
+<p>Contrasting colors, also known as complementary colors, are colors from opposing segments of the color wheel. Colors that are directly across from one another on a basic color wheel provide maximum contrast.</p>
+<p>This doesn't mean colors should only be limited to contrasting colors, but instead that care should be taken to ensure a sufficient level of contrast in body text, logos, and essential diagrams or other pieces of content.</p>
+<p>A contrast ratio of <b>4.5:1</b> is the minimum <a href="https://www.w3.org/WAI/standards-guidelines/wcag/">Web Content Accessibility Guideline (<abbr title="Web Content Accessibility Guideline">WCAG</abbr>)</a> 2 standard for regular sized text. The level to which a pair of colors are contrasted is measured with a grade system, known as "levels of conformance". The highest attainable grade is AAA, which requires a <b>7:1</b> contrast ratio.</p>
+<p>W3C states that because it is not always possible to reach the AAA level of conformance across entire sites, the goal is to get the highest level in crucial areas across a site, such as headlines and body text.</p>
+</td>
+<td width="250" valign="top"><img src="https://mycommonaccess.com/admin/fm/source/3846_adotlabs2/color-wheel-vector-clipart.png"></td>
+</tr>
+</table>
