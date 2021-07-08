@@ -6,5 +6,5 @@
 * [[CSS|Coding Standards: CSS]]
   * [[Declaration Order|Coding Standards: CSS Declaration Order]]
 * [[SCSS|Coding Standards: SCSS]]
-* JavaScript
+* [[JavaScript|Coding Standards: JavaScript]]
 * [[PHP|Coding Standards: PHP]]

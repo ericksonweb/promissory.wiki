@@ -145,7 +145,7 @@ Comments that require two or more lines are written in a "docblock" format.
    * documentation. It can include example HTML, URLs, or any other information
    * that is deemed necessary or useful.
    */
-  $variable = 'var'; 
+  $variable = 'var';
   if ($variable == 'var') {
     …
   }
