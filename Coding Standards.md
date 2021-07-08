@@ -11,6 +11,20 @@ These standards apply to all programming languages in all use cases.
 * Use **2 spaces** for each level of indentation.
     * Do not use tabs for indentation. Using tabs can lead to inconsistent display of the source code in different editors.
 * In general, lines of code should be **no longer than 80 characters**, but exceptions are allowed if absolutely necessary.
+
+* For values that are literal text strings, use double quotes instead of single quotes to avoid the need to escape characters...
+
+  ```javascript
+  var literalString = "This value is a literal text string.";
+  ```
+  
+* ...otherwise, use single quotes within values where applicable:
+
+  ```css
+  background-image: url('path/image.png');
+  font-family: 'Sutro', serif;
+  ```
+
 * Lines should have **no trailing whitespace at the end**.
 * Files should be formatted with Unix line endings (`\n` or `LF`), not Windows line endings (`\r\n` or `CRLF`).
 * All files should end in a single newline (`\n`).

@@ -126,19 +126,6 @@
   }
   ```
   
-* For property values that are text strings, use double quotes instead of single quotes to avoid the need to escape characters...
-
-  ```
-  content: "This property's value is a text string.";
-  ```
-  
-* ...otherwise, use single quotes within property values where applicable:
-
-  ```
-  background-image: url('path/image.png');
-  font-family: 'Sutro', serif;
-  ```
-
 * Avoid specifying units for zero-values. For example, use `margin: 0;` instead of `margin: 0px;`.
 * Include leading zeroes in decimal values less than 1: `0.5em` instead of `.5em`.
 * Include a space after each comma in comma-separated property or function values.
