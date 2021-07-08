@@ -209,8 +209,14 @@ Adding alternative ("alt") text to images is a tenet of web accessibility. Visua
 ---
 
 ## Color Contrast
-<img src="https://mycommonaccess.com/admin/fm/source/3846_adotlabs2/color-wheel-vector-clipart.png" width="250" style="float: right; margin: 1.5em;">
+<table>
+<tr>
+<td>
 <p>Contrasting colors, also known as complementary colors, are colors from opposing segments of the color wheel. Colors that are directly across from one another on a basic color wheel provide maximum contrast.</p>
 <p>This doesn't mean colors should only be limited to contrasting colors, but instead that care should be taken to ensure a sufficient level of contrast in body text, logos, and essential diagrams or other pieces of content.</p>
 <p>A contrast ratio of <b>4.5:1</b> is the minimum <a href="https://www.w3.org/WAI/standards-guidelines/wcag/">Web Content Accessibility Guideline (<abbr title="Web Content Accessibility Guideline">WCAG</abbr>)</a> 2 standard for regular sized text. The level to which a pair of colors are contrasted is measured with a grade system, known as "levels of conformance". The highest attainable grade is AAA, which requires a <b>7:1</b> contrast ratio.</p>
 <p>W3C states that because it is not always possible to reach the AAA level of conformance across entire sites, the goal is to get the highest level in crucial areas across a site, such as headlines and body text.</p>
+</td>
+<td width="250"><img src="https://mycommonaccess.com/admin/fm/source/3846_adotlabs2/color-wheel-vector-clipart.png" width="250"></td>
+</tr>
+</table>
