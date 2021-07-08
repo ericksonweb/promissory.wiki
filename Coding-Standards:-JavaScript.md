@@ -1,3 +1,7 @@
+> :information_source: **Promissory follows the same JavaScript coding standards set forth by the [Airbnb JavaScript Style Guide](https://github.com/airbnb/javascript/)**, which is also the [standard adopted by Drupal](https://www.drupal.org/docs/develop/standards/javascript/javascript-coding-standards). Basic standards and any minor variations are detailed below.
+
+---
+
 * Always include semicolons (`;`) at the end of JavaScript statements.
 
 ---
