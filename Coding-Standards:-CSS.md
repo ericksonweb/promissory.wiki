@@ -210,3 +210,6 @@ Comments that require two or more lines are written in a "docblock" format.
   ```
 
 ---
+
+## File Directory Structure
+Organize your CSS files into a <abbr title="Scalable and Modular Architecture for CSS">SMACSS</abbr> structure.

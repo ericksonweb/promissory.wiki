@@ -78,3 +78,124 @@ SCSS rulesets can contain additional code such as variables, mixins, nested sele
   ```
 
 ---
+
+## File Directory Structure
+Organize your SCSS files into an <a href=""><abbr title="Inverted Triangle CSS">ITCSS</abbr></a> structure. ITCSS separates styling into seven "layers" &mdash; each of which is a logical progression from the last. Each layer increases in specificity, gets more explicit and intentioned, and narrows the reach of the selectors used.
+
+<table width="100%">
+<tr>
+<td style="text-align: center;">
+
+<table width="100%">
+<tr>
+<td style="text-align: center; width: 295px;">
+<p>
+<b>1. Settings (Variables)</b><br>
+<i>/scss/1__settings/</i>
+</p>
+</td>
+<td>
+<p>Global SCSS variables (fonts, colors, etc.). Accessible from anywhere. Does not output any CSS.</p>
+</td>
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+<td width="2.5%"></td>
+<td style="text-align: center; width: 295px;">
+<p>
+<b>2. Tools (Functions)</b><br>
+<i>/scss/2__tools/</i>
+</p>
+</td>
+<td>
+<p>Global SCSS mixins and functions. Accessible from anywhere. Does not output any CSS.</p>
+</td>
+<td width="2.5%"></td>
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+<td width="5%"></td>
+<td style="text-align: center; width: 295px;">
+<p>
+<b>3. Generic (Resets)</b><br>
+<i>/scss/3__generic/</i>
+</p>
+</td>
+<td>
+<p>Global SCSS mixins and functions. Accessible from anywhere. Does not output any CSS.</p>
+</td>
+<td width="5%"></td>
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+<td width="7.5%"></td>
+<td style="text-align: center; width: 295px;">
+<p>
+<b>4. Elements (Base/Atoms)</b><br>
+<i>/scss/4__elements/</i>
+</p>
+</td>
+<td>
+<p>Global SCSS mixins and functions. Accessible from anywhere. Does not output any CSS.</p>
+</td>
+<td width="7.5%"></td>
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+<td width="10%"></td>
+<td style="text-align: center; width: 295px;">
+<p>
+<b>5. Objects (Patterns/Molucules)</b><br>
+<i>/scss/5__objects/</i>
+</p>
+</td>
+<td>
+<p>Global SCSS mixins and functions. Accessible from anywhere. Does not output any CSS.</p>
+</td>
+<td width="10%"></td>
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+<td width="12.5%"></td>
+<td style="text-align: center; width: 295px;">
+<p>
+<b>6. Components (Organisms)</b><br>
+<i>/scss/6__components/</i>
+</p>
+</td>
+<td>
+<p>Global SCSS mixins and functions. Accessible from anywhere. Does not output any CSS.</p>
+</td>
+<td width="12.5%"></td>
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+<td width="15%"></td>
+<td style="text-align: center; width: 295px;">
+<p>
+<b>7. Utilities</b><br>
+<i>/scss/7__utilities/</i>
+</p>
+</td>
+<td>
+<p>Global SCSS mixins and functions. Accessible from anywhere. Does not output any CSS.</p>
+</td>
+<td width="15%"></td>
+</tr>
+</table>
+
+</td>
+</tr>
+</table>

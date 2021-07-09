@@ -8,3 +8,5 @@
 * [[SCSS|Coding Standards: SCSS]]
 * [[JavaScript|Coding Standards: JavaScript]]
 * [[PHP|Coding Standards: PHP]]
+
+**[[Methodologies|Methodologies]]**
