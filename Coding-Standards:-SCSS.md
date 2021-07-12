@@ -90,12 +90,12 @@ Organize your SCSS files into the following <a href=""><abbr title="Inverted Tri
 <td rowspan="4" width="45%"><img src="images/itcss-triangle.png"></td>
 </tr>
 <tr>
-<td><b>1. Settings</b></td>
+<td><b>1.&nbsp;Settings</b></td>
 <td><i>/scss/<b>1__settings</b></i></td>
 <td>Global variables (fonts, colors, etc.).</td>
 </tr>
 <tr>
-<td><b>2. Tools</b></td>
+<td><b>2.&nbsp;Tools</b></td>
 <td><i>/scss/<b>2__tools</b></i></td>
 <td>Global mixins and functions.</td>
 </tr>
@@ -103,33 +103,33 @@ Organize your SCSS files into the following <a href=""><abbr title="Inverted Tri
 <td colspan="3"><b>Note:</b> These first two layers in the ITCSS "triangle" do not output any CSS on their own. They are used to define the variables, mixins, functions, etc. which are used by the following layers.</td>
 </tr>
 <tr>
-<td><b>3. Generic</b></td>
+<td><b>3.&nbsp;Generic</b></td>
 <td><i>/scss/<b>3__generic</b></i></td>
 <td colspan="2">Low-specificity, high-level, far-reaching rulesets (e.g. normalize, reset, box-sizing, etc.). <b>This is the first layer that generates actual CSS.</b>
 </td>
 </tr>
 <tr>
-<td><b>4. Elements</b></td>
+<td><b>4.&nbsp;Elements</b></td>
 <td><i>/scss/<b>4__elements</b></i></td>
 <td colspan="2">Bare, unclassed HTML elements (<code>&lt;a&gt;</code>, <code>&lt;button&gt;</code>, <code>&lt;input&gt;</code>, etc.)<br>
 <i>Equivalent to <b>Atoms</b> (Atomic) or <b>Base</b> (SMACSS)</i>
 </td>
 </tr>
 <tr>
-<td><b>5. Patterns</b></td>
+<td><b>5.&nbsp;Patterns</b></td>
 <td><i>/scss/<b>5__patterns</b></i></td>
 <td colspan="2">Class-based selectors that define reusable layout and design patterns. Written using BEM.<br>
 <i>Equivalent to <b>Objects</b> (OOCSS) or <b>Layout</b> (SMACSS)</i>
 </td>
 </tr>
 <tr>
-<td><b>6. Components</b></td>
+<td><b>6.&nbsp;Components</b></td>
 <td><i>/scss/<b>6__components</b></i></td>
 <td colspan="2">Class-based, distinct pieces of UI which incorporate Elements and Patterns. Written using BEM.<br>
 <i>Equivalent to <b>Molecules</b> and <b>Organisms</b> (Atomic) or <b>Modules</b> (SMACSS)</i></td>
 </tr>
 <tr>
-<td><b>7. Utilities</b></td>
+<td><b>7.&nbsp;Utilities</b></td>
 <td><i>/scss/<b>7__utilities</b></i></td>
 <td colspan="2">High-specificity selectors, overrides and helper classes.</td>
 </tr>
