@@ -80,8 +80,6 @@ SCSS rulesets can contain additional code such as variables, mixins, nested sele
 ---
 
 ## File Directory Structure
-<img src="images/itcss-triangle.png" width="300" style="float: right;">
-
 Organize your SCSS files into the following <a href=""><abbr title="Inverted Triangle CSS">ITCSS</abbr></a>-based structure. ITCSS separates styles into seven "layers" &mdash; each of which is a logical progression from the last. Each layer increases in specificity and narrows the reach of the selectors used.
 
 <table>
@@ -89,7 +87,7 @@ Organize your SCSS files into the following <a href=""><abbr title="Inverted Tri
 <th>Layer</th>
 <th>Folder</th>
 <th>Description</th>
-<td rowspan="9" width="45%"><img src="images/itcss-triangle.png"></td>
+<td rowspan="4" width="45%"><img src="images/itcss-triangle.png"></td>
 </tr>
 <tr>
 <td><b>1. Settings</b></td>
@@ -107,28 +105,28 @@ Organize your SCSS files into the following <a href=""><abbr title="Inverted Tri
 <tr>
 <td><b>3. Generic</b></td>
 <td><i>/scss/<b>3__generic</b></i></td>
-<td>
+<td colspan="2">
 <p>Low-specificity, high-level, far-reaching rulesets (e.g. normalize, reset, box-sizing, etc.). <b>This is the first layer that generates actual CSS.</b></p>
 </td>
 </tr>
 <tr>
 <td><b>4. Elements</b> (Atoms/Base)</td>
 <td><i>/scss/<b>4__elements</b></i></td>
-<td>Bare, unclassed HTML elements (<code>&lt;a&gt;</code>, <code>&lt;button&gt;</code>, <code>&lt;input&gt;</code>, etc.)</td>
+<td colspan="2">Bare, unclassed HTML elements (<code>&lt;a&gt;</code>, <code>&lt;button&gt;</code>, <code>&lt;input&gt;</code>, etc.)</td>
 </tr>
 <tr>
 <td><b>5. Patterns</b> (Objects/Layout)</td>
 <td><i>/scss/<b>5__patterns</b></i></td>
-<td>Class-based selectors that define reusable layout and design patterns.</td>
+<td colspan="2">Class-based selectors that define reusable layout and design patterns.</td>
 </tr>
 <tr>
 <td><b>6. Components</b> (Molecules)</td>
 <td><i>/scss/<b>6__components</b></i></td>
-<td>Named, distinct, recognizable pieces of UI which can extend and/or modify Patterns.</td>
+<td colspan="2">Named, distinct, recognizable pieces of UI which can extend and/or modify Patterns.</td>
 </tr>
 <tr>
 <td><b>7. Utilities</b></td>
 <td><i>/scss/<b>7__utilities</b></i></td>
-<td>High-specificity selectors, overrides and helper classes.</td>
+<td colspan="2">High-specificity selectors, overrides and helper classes.</td>
 </tr>
 </table>
