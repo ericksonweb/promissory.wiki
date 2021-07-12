@@ -105,8 +105,7 @@ Organize your SCSS files into the following <a href=""><abbr title="Inverted Tri
 <tr>
 <td><b>3. Generic</b></td>
 <td><i>/scss/<b>3__generic</b></i></td>
-<td colspan="2">
-<p>Low-specificity, high-level, far-reaching rulesets (e.g. normalize, reset, box-sizing, etc.). <b>This is the first layer that generates actual CSS.</b></p>
+<td colspan="2">Low-specificity, high-level, far-reaching rulesets (e.g. normalize, reset, box-sizing, etc.). <b>This is the first layer that generates actual CSS.</b>
 </td>
 </tr>
 <tr>
