@@ -100,7 +100,7 @@ Organize your SCSS files into the following <a href=""><abbr title="Inverted Tri
 <td>Global mixins and functions.</td>
 </tr>
 <tr>
-<td colspan="3"><b>Note:</b> The first two layers in the ITCSS "triangle" do not output any CSS on their own. They are used to define the variables, mixins, functions, etc. which are used by the following layers.</td>
+<td colspan="3"><b>Note:</b> These first two layers in the ITCSS "triangle" do not output any CSS on their own. They are used to define the variables, mixins, functions, etc. which are used by the following layers.</td>
 </tr>
 <tr>
 <td><b>3. Generic</b></td>
@@ -109,19 +109,24 @@ Organize your SCSS files into the following <a href=""><abbr title="Inverted Tri
 </td>
 </tr>
 <tr>
-<td><b>4. Elements</b> (Atoms/Base)</td>
+<td><b>4. Elements</b></td>
 <td><i>/scss/<b>4__elements</b></i></td>
-<td colspan="2">Bare, unclassed HTML elements (<code>&lt;a&gt;</code>, <code>&lt;button&gt;</code>, <code>&lt;input&gt;</code>, etc.)</td>
+<td colspan="2">Bare, unclassed HTML elements (<code>&lt;a&gt;</code>, <code>&lt;button&gt;</code>, <code>&lt;input&gt;</code>, etc.)<br>
+<i>Equivalent to <b>Atoms</b> (Atomic) or <b>Base</b> (SMACSS)</i>
+</td>
 </tr>
 <tr>
-<td><b>5. Patterns</b> (Objects/Layout)</td>
+<td><b>5. Patterns</b></td>
 <td><i>/scss/<b>5__patterns</b></i></td>
-<td colspan="2">Class-based selectors that define reusable layout and design patterns.</td>
+<td colspan="2">Class-based selectors that define reusable layout and design patterns. Written using BEM.<br>
+<i>Equivalent to <b>Objects</b> (OOCSS) or <b>Layout</b> (SMACSS)</i>
+</td>
 </tr>
 <tr>
-<td><b>6. Components</b> (Molecules)</td>
+<td><b>6. Components</b></td>
 <td><i>/scss/<b>6__components</b></i></td>
-<td colspan="2">Named, distinct, recognizable pieces of UI which can extend and/or modify Patterns.</td>
+<td colspan="2">Class-based, distinct pieces of UI which incorporate Elements and Patterns. Written using BEM.<br>
+<i>Equivalent to <b>Molecules</b> and <b>Organisms</b> (Atomic) or <b>Modules</b> (SMACSS)</i></td>
 </tr>
 <tr>
 <td><b>7. Utilities</b></td>
