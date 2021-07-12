@@ -80,7 +80,9 @@ SCSS rulesets can contain additional code such as variables, mixins, nested sele
 ---
 
 ## File Directory Structure
-Organize your SCSS files into an <a href=""><abbr title="Inverted Triangle CSS">ITCSS</abbr></a>-based structure. ITCSS separates styles into seven "layers" &mdash; each of which is a logical progression from the last. Each layer increases in specificity and narrows the reach of the selectors used.
+<img src="images/itcss-triangle.png" width="300" style="float: right;">
+
+Organize your SCSS files into the following <a href=""><abbr title="Inverted Triangle CSS">ITCSS</abbr></a>-based structure. ITCSS separates styles into seven "layers" &mdash; each of which is a logical progression from the last. Each layer increases in specificity and narrows the reach of the selectors used.
 
 <table>
 <tr>
