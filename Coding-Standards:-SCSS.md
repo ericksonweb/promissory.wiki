@@ -79,8 +79,8 @@ SCSS rulesets can contain additional code such as variables, mixins, nested sele
 
 ---
 
-## File Directory Structure
-Organize your SCSS files into the following <a href=""><abbr title="Inverted Triangle CSS">ITCSS</abbr></a>-based structure. ITCSS separates styles into seven "layers" &mdash; each of which is a logical progression from the last. Each layer increases in specificity and narrows the reach of the selectors used.
+## Architecture
+Organize your SCSS files into the following <a href="https://www.xfive.co/blog/itcss-scalable-maintainable-css-architecture/"><abbr title="Inverted Triangle CSS">ITCSS</abbr></a>-based structure. ITCSS separates CSS into "layers" &mdash; each of which is a logical progression from the last. Each layer increases in specificity and narrows the reach of the selectors used.
 
 <table>
 <tr>
@@ -91,12 +91,12 @@ Organize your SCSS files into the following <a href=""><abbr title="Inverted Tri
 </tr>
 <tr>
 <td><b>1.&nbsp;Settings</b></td>
-<td><i>/scss/<b>1__settings</b></i></td>
+<td><i>/scss/<b>1__settings/</b></i></td>
 <td>Global variables (fonts, colors, etc.).</td>
 </tr>
 <tr>
 <td><b>2.&nbsp;Tools</b></td>
-<td><i>/scss/<b>2__tools</b></i></td>
+<td><i>/scss/<b>2__tools/</b></i></td>
 <td>Global mixins and functions.</td>
 </tr>
 <tr>
@@ -104,33 +104,46 @@ Organize your SCSS files into the following <a href=""><abbr title="Inverted Tri
 </tr>
 <tr>
 <td><b>3.&nbsp;Generic</b></td>
-<td><i>/scss/<b>3__generic</b></i></td>
+<td><i>/scss/<b>3__generic/</b></i></td>
 <td colspan="2">Low-specificity, high-level, far-reaching rulesets (e.g. normalize, reset, box-sizing, etc.). <b>This is the first layer that generates actual CSS.</b>
 </td>
 </tr>
 <tr>
 <td><b>4.&nbsp;Elements</b></td>
-<td><i>/scss/<b>4__elements</b></i></td>
-<td colspan="2">Bare, unclassed HTML elements (<code>&lt;a&gt;</code>, <code>&lt;button&gt;</code>, <code>&lt;input&gt;</code>, etc.)<br>
-<i>Equivalent to <b>Atoms</b> (Atomic) or <b>Base</b> (SMACSS)</i>
+<td><i>/scss/<b>4__elements/</b></i></td>
+<td colspan="2">Bare, un-classed HTML elements (<code>&lt;a&gt;</code>, <code>&lt;button&gt;</code>, <code>&lt;input&gt;</code>, etc.)<br>
+<i>a.k.a. <b>Atoms</b> ([[Atomic|Methodologies#atomic]]); <b>Base</b> ([[Atomic|Methodologies#smacss]])</i>
 </td>
 </tr>
 <tr>
 <td><b>5.&nbsp;Patterns</b></td>
-<td><i>/scss/<b>5__patterns</b></i></td>
-<td colspan="2">Class-based selectors that define reusable layout and design patterns. Written using BEM.<br>
-<i>Equivalent to <b>Objects</b> (OOCSS) or <b>Layout</b> (SMACSS)</i>
+<td><i>/scss/<b>5__patterns/</b></i></td>
+<td colspan="2">Class-based selectors that define reusable layout and object patterns.<br>
+<i>a.k.a. <b>Objects</b> (OOCSS); <b>Layout</b> ([[Atomic|Methodologies#smacss]])</i>
 </td>
 </tr>
 <tr>
 <td><b>6.&nbsp;Components</b></td>
-<td><i>/scss/<b>6__components</b></i></td>
+<td><i>/scss/<b>6__components/</b></i></td>
 <td colspan="2">Class-based, distinct pieces of UI which incorporate Elements and Patterns. Written using BEM.<br>
-<i>Equivalent to <b>Molecules</b> and <b>Organisms</b> (Atomic) or <b>Modules</b> (SMACSS)</i></td>
+<i>a.k.a. <b>Molecules</b> and <b>Organisms</b> ([[Atomic|Methodologies#atomic]]); <b>Modules</b> ([[Atomic|Methodologies#smacss]])</i></td>
 </tr>
 <tr>
-<td><b>7.&nbsp;Utilities</b></td>
-<td><i>/scss/<b>7__utilities</b></i></td>
+<td colspan="4"><b>Note:</b> Rules in the following two layers (<b>State</b> and <b>Theme</b>) are typically already defined in the Components layer as part of their respective component, but any <b>State</b> or <b>Theme</b> rules that can apply globally or to multiple Components should be defined separately.</td>
+</tr>
+<tr>
+<td><b>7.&nbsp;State</b></td>
+<td><i>/scss/<b>7__state/</b></i></td>
+<td colspan="2">Global state rules that are not part of a specific Component.</td>
+</tr>
+<tr>
+<td><b>8.&nbsp;Theme</b></td>
+<td><i>/scss/<b>7__theme/</b></i></td>
+<td colspan="2">Purely visual styles (background, colors, typography, shadows, etc.) that are not part of a specific Component.</td>
+</tr>
+<tr>
+<td><b>9.&nbsp;Utilities</b></td>
+<td><i>/scss/<b>8__utilities/</b></i></td>
 <td colspan="2">High-specificity selectors, overrides and helper classes.</td>
 </tr>
 </table>

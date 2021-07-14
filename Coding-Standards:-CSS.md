@@ -211,5 +211,49 @@ Comments that require two or more lines are written in a "docblock" format.
 
 ---
 
-## File Directory Structure
-Organize your CSS files into a <abbr title="Scalable and Modular Architecture for CSS">SMACSS</abbr> structure.
+## Architecture
+Organize your CSS files into a <a href="http://smacss.com"><abbr title="Scalable and Modular Architecture for CSS">SMACSS</abbr></a> structure. SMACSS separates CSS into five categories &mdash; each of which is narrower in scope than the previous category.
+
+CSS files will typically be created from [[compiled SCSS|Coding Standards: SCSS]]. Each SMACSS layer below indicates which SCSS layers should be compiled to create the respective CSS files.
+
+<table>
+<tr>
+<th>Layer</th>
+<th>Folder</th>
+<th>SCSS</th>
+<th>Description</th>
+</tr>
+<tr>
+<td><b>1.&nbsp;Base</b></td>
+<td><i>/css/<b>base/</b></i></td>
+<td><i>Generic</i> and <i>Elements</i></td>
+<td>Base rules are applied directly to HTML element selectors and do not target classes.</td>
+</tr>
+<tr>
+<td><b>2.&nbsp;Layout</b></td>
+<td><i>/css/<b>layout/</b></i></td>
+<td><i>Patterns</i></td>
+<td>Class-based selectors that define layout and object patterns.</td>
+</tr>
+<tr>
+<td><b>3.&nbsp;Components</b></td>
+<td><i>/css/<b>components/</b></i></td>
+<td><i>Components</i></td>
+<td>Class-based selectors that define distinct, named pieces of UI.</td>
+</tr>
+<tr>
+<td colspan="4"><b>Note:</b> Rules in the following two layers (<b>State</b> and <b>Theme</b>) are typically already defined in the Components layer as part of their respective component, but any <b>State</b> or <b>Theme</b> rules that can apply globally or to multiple Components should be defined separately.</td>
+</tr>
+<tr>
+<td><b>4.&nbsp;State</b></td>
+<td><i>/css/<b>state/</b></i></td>
+<td><i>State</i></td>
+<td>Global state rules that are not part of a specific Component.</td>
+</tr>
+<tr>
+<td><b>5.&nbsp;Theme</b></td>
+<td><i>/css/<b>theme/</b></i></td>
+<td><i>Theme</i> and <i>Utilities</i></td>
+<td>Purely visual styles (background, colors, typography, shadows, etc.) that are not part of a specific Component.</td>
+</tr>
+</table>
