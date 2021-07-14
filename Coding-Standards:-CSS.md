@@ -214,7 +214,7 @@ Comments that require two or more lines are written in a "docblock" format.
 ## Architecture
 Organize your CSS files into a <a href="http://smacss.com"><abbr title="Scalable and Modular Architecture for CSS">SMACSS</abbr></a> structure. SMACSS separates CSS into five categories &mdash; each of which is narrower in scope than the previous category.
 
-CSS files will typically be created from [[compiled SCSS|Coding Standards: SCSS]]. Each SMACSS layer below indicates which SCSS layers should be compiled to create the respective CSS files.
+CSS files will typically be created from [[compiled SCSS|Coding Standards: SCSS#architecture]]. Each SMACSS layer below indicates which ITCSS layers should be compiled to create the respective CSS files.
 
 <table>
 <tr>
