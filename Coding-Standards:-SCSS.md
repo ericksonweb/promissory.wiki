@@ -112,7 +112,7 @@ Organize your SCSS files into the following <a href="https://www.xfive.co/blog/i
 <td><b>4.&nbsp;Elements</b></td>
 <td><i>/scss/<b>4__elements/</b></i></td>
 <td colspan="2">Bare, un-classed HTML elements (<code>&lt;a&gt;</code>, <code>&lt;button&gt;</code>, <code>&lt;input&gt;</code>, etc.)<br>
-<i>a.k.a. <b>Atoms</b> ([[Atomic|Methodologies#atomic]]); <b>Base</b> ([[Atomic|Methodologies#smacss]])</i>
+<i>a.k.a. <b>Atoms</b> ([[Atomic|Methodologies#atomic-design]]); <b>Base</b> ([[Atomic|Methodologies#smacss]])</i>
 </td>
 </tr>
 <tr>
@@ -126,7 +126,7 @@ Organize your SCSS files into the following <a href="https://www.xfive.co/blog/i
 <td><b>6.&nbsp;Components</b></td>
 <td><i>/scss/<b>6__components/</b></i></td>
 <td colspan="2">Class-based, distinct pieces of UI which incorporate Elements and Patterns. Written using BEM.<br>
-<i>a.k.a. <b>Molecules</b> and <b>Organisms</b> ([[Atomic|Methodologies#atomic]]); <b>Modules</b> ([[Atomic|Methodologies#smacss]])</i></td>
+<i>a.k.a. <b>Molecules</b> and <b>Organisms</b> ([[Atomic|Methodologies#atomic-design]]); <b>Modules</b> ([[Atomic|Methodologies#smacss]])</i></td>
 </tr>
 <tr>
 <td colspan="4"><b>Note:</b> Rules in the following two layers (<b>State</b> and <b>Theme</b>) are typically already defined in the Components layer as part of their respective component, but any <b>State</b> or <b>Theme</b> rules that can apply globally or to multiple Components should be defined separately.</td>
