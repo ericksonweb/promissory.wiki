@@ -236,7 +236,7 @@ CSS files will typically be created from [[compiled SCSS|Coding Standards: SCSS#
 <td>Class-based selectors that define layout and object patterns.</td>
 </tr>
 <tr>
-<td><b>3.&nbsp;Components <sup>*</sup></b></td>
+<td><b>3.&nbsp;Components&nbsp;<sup>*</sup></b></td>
 <td><i>/css/<b>components/</b></i></td>
 <td><i>Components</i></td>
 <td>Class-based selectors that define distinct, named pieces of UI. Written using [[BEM|Methodologies#bem-block-element-modifier]].</td>
@@ -258,4 +258,4 @@ CSS files will typically be created from [[compiled SCSS|Coding Standards: SCSS#
 </tr>
 </table>
 
-<b><sup>*</sup></b> <i>Called "Modules" in SMACSS spec, but renamed to Components to avoid confusion with "modules" terminology used by Drupal.</i>
+<b><sup>*</sup></b> <i>Called "Modules" in SMACSS spec, but renamed to "Components" to avoid confusion with "modules" terminology used by&nbsp;Drupal.</i>
