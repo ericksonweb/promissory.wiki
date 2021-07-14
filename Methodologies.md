@@ -41,8 +41,8 @@ BEMIT takes the BEM naming convention a step further by incorporating [prefixed 
 
 Prefix           | Namespace
 ---------------- | ---------------
-`o-`             | Object
 `l-`             | Layout
+`o-`             | Object
 `c-`             | Component
 `is-` or `has-`  | State
 `t-`             | Theme
