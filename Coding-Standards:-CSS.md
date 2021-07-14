@@ -239,7 +239,7 @@ CSS files will typically be created from [[compiled SCSS|Coding Standards: SCSS]
 <td><b>3.&nbsp;Components</b></td>
 <td><i>/css/<b>components/</b></i></td>
 <td><i>Components</i></td>
-<td>Class-based selectors that define distinct, named pieces of UI.</td>
+<td>Class-based selectors that define distinct, named pieces of UI. Written using [[BEM|Methodologies#bem-block-element-modifier]].</td>
 </tr>
 <tr>
 <td colspan="4"><b>Note:</b> Rules in the following two layers (<b>State</b> and <b>Theme</b>) are typically already defined in the Components layer as part of their respective component, but any <b>State</b> or <b>Theme</b> rules that can apply globally or to multiple Components should be defined separately.</td>

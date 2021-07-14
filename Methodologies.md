@@ -13,10 +13,9 @@ Atomic Design is a core methodology for creating modular, component-based web ap
 </dl>
 
 ## Architectures
+To facilitate Atomic, object-oriented code, we use a combination of architectures that 
+
+### OOCSS
 
 ### BEM (Block-Element-Modifier)
 <dfn><abbr title="Block-Element-Modifier">BEM</abbr></dfn> is a widely adopted naming convention used in component-based design. It is a class-based system that categorizes elements into three distinct roles, ensuring that components are rendered consistently across different use cases.
-
-### ITCSS (Inverted Triangle CSS)
-
-### SMACSS

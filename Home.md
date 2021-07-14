@@ -1,6 +1,6 @@
 ## Promissory Development
 
-<dfn>Promissory Development</dfn> is the collective name for the coding standards and web development best practices used by Erickson Senior Living. 
+<dfn>Promissory Development</dfn> is the collective name for the [[coding standards|Coding Standards]] and [[web development methodologies|Methodologies]] used by Erickson Senior Living. 
 
 > **By adhering to the Promissory Development guidelines, we can more easily:**
 >
