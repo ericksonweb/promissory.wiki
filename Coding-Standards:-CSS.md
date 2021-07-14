@@ -236,7 +236,7 @@ CSS files will typically be created from [[compiled SCSS|Coding Standards: SCSS#
 <td>Class-based selectors that define layout and object patterns.</td>
 </tr>
 <tr>
-<td><b>3.&nbsp;Components</b></td>
+<td><b>3.&nbsp;Components</b><br><i>("Modules"&nbsp;in&nbsp;SMACSS&nbsp;spec)</i></td>
 <td><i>/css/<b>components/</b></i></td>
 <td><i>Components</i></td>
 <td>Class-based selectors that define distinct, named pieces of UI. Written using [[BEM|Methodologies#bem-block-element-modifier]].</td>
