@@ -48,7 +48,16 @@ The `<head>` element (also called the "head tag" &mdash; and not to be confused 
   -->
   <script async src="async.js"></script>
   
-  <!-- Add critical path or other inline CSS. -->
+  <!--
+    Add critical path or other inline CSS.
+    
+    Critical path CSS are styles that affect content a viewer sees immediately 
+    on page load, before scrolling -- also known as "above the fold." There is 
+    no universally defined viewport height of what is considered above the fold 
+    content since there is a myriad of devices and screen sizes. However, a good
+    rule of thumb is to consider anything within the header and first main 
+    content block to be "critical."
+  -->
   <style>
     …
   </style>
@@ -79,7 +88,7 @@ The `<head>` element (also called the "head tag" &mdash; and not to be confused 
   <link rel="preload" href="/path/to/my.css" as="style" media="print" onload="this.media='all'; this.rel='stylesheet'; this.onload=null;">
   <noscript><link rel="stylesheet" href="/path/to/my.css"></noscript>
   
-  <!-- Additional <link rel="preload"> elements. -->
+  <!-- Additional <link rel="preload"> non-CSS elements. -->
   <link rel="preload" … >
 
   <!-- Set the document's title. -->
@@ -128,16 +137,28 @@ The `<head>` element (also called the "head tag" &mdash; and not to be confused 
   
 * ...or can be placed inline to describe singular elements or lines of code; for example, to document the closing tags of multiple nested elements.
 
+  > **Note:** Closing tag comments should be used on block-level elements whose closing tag is 10 or more lines away from its opening tag.
+
   ```html
   <div class="container">
     <div class="wrapper">
       <div class="pattern">
         <div class="component-a">
-          …
+          <h2>…</h2>
+          <p>…<span>…</span></p>
+          <p>…</p>
+          <div class="component-a__element">
+            <h3>…</h3>
+            <ul>
+              <li>…</li>
+              <li>…</li>
+            </ul>
+          </div>
         </div> <!-- /.component-a -->
         <div class="component-b">
-          …
-        </div> <!-- /.component-b -->
+          <h2>…</h2>
+          <p>…</p>
+        </div>
       </div> <!-- /.pattern -->
     </div> <!-- /.wrapper -->
   </div> <!-- /.container -->

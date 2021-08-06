@@ -88,35 +88,35 @@ Sectioning elements define an HTML page's document "outline," which is how scree
 </table>
 
 ### Inline Elements
-Inline semantic elements define the meaning or function of a word, line, or any arbitrary piece of text. There are [many inline semantic text elements](https://developer.mozilla.org/en-US/docs/Web/HTML/Element#inline_text_semantics), but the four below are of particular note &mdash; historically, these elements have been used solely for styling purposes, but their semantic purpose now requires careful attention. Browsers will typically style these elements with default CSS styles, but they should not be used only for styling purposes.
+Inline semantic elements define the meaning or function of a word, line, or any arbitrary piece of text. There are [many inline semantic text elements](https://developer.mozilla.org/en-US/docs/Web/HTML/Element#inline_text_semantics), but the four below are of particular note &mdash; historically, these elements have been used (or misused) for styling purposes, but their semantic purpose now requires careful attention. Browsers will typically style these elements with default CSS styles, but they **should not be used for styling purposes**.
 
 <table>
 <tr>
 <td><code>&lt;b&gt;</code></td>
 <td>
-<p><code>&lt;b&gt;</code> is used to draw the reader's attention to the element's contents, but does not grant them special importance. Typically rendered in bold weight by default.</p>
-<p><pre><code>The most popular animals at the zoo are &lt;b&gt;lions&lt;/b&gt;, &lt;b&gt;giraffes&lt;/b&gt; and &lt;b&gt;monkeys&lt;/b&gt;.</code></pre></p>
+<p><code>&lt;b&gt;</code> is used to simply draw the reader's attention to the element's contents, but does not grant them any heightened importance. Browsers will typically render <code>&lt;b&gt;</code> in a bold font weight by default.</p>
+<pre><p><code>Learn how an Erickson Senior Living managed community adds &lt;b&gt;fun&lt;/b&gt;, &lt;b&gt;freedom&lt;/b&gt; & &lt;b&gt;peace of mind&lt;/b&gt; to your retirement.</code></p><p>Learn how an Erickson Senior Living managed community adds <b>fun</b>, <b>freedom</b> & <b>peace of mind</b> to your retirement.</p></pre>
 </td>
 </tr>
 <tr>
 <td><code>&lt;strong&gt;</code></td>
 <td>
-<p>Unlike <code>&lt;b&gt;</code>, the <code>&lt;strong&gt;</code> element indicates that its contents <em>do</em> have importance, seriousness, or urgency. Typically rendered in bold weight by default.</p>
-<p><pre><code>When you visit the zoo, &lt;strong&gt;do not enter the animal enclosures&lt;/strong&gt;.</code></pre></p>
+<p>Unlike <code>&lt;b&gt;</code>, the <code>&lt;strong&gt;</code> element indicates that its contents <em>do</em> have heightened importance, seriousness, or urgency. Browsers will typically render <code>&lt;strong&gt;</code> in a bold font weight by default.</p>
+<pre><p><code>The Priority List is more than just a waiting list; &lt;strong&gt;it's the only way to claim your home here and gain valuable perks&lt;/strong&gt;.</code></p><p>The Priority List is more than just a waiting list; <strong>it's the only way to claim your home here and gain valuable perks</strong>.</p></pre>
 </td>
 </tr>
 <tr>
 <td><code>&lt;i&gt;</code></td>
 <td>
-<p><code>&lt;i&gt;</code> represents a range of text that is set off from the normal text for some reason, such as idiomatic text, technical terms, taxonomical designations, among others. It does not grant the text any special importance or emphasis. Typically rendered in italics by default.</p>
-<p><pre><code>The newest animal at the zoo is &lt;i&gt;Diomedea epomophora&lt;/i&gt;, or southern royal albatross.</code></pre></p>
+<p><code>&lt;i&gt;</code> represents a range of text that is set off from the normal text for some reason, such as idiomatic text, technical terms, taxonomical designations, among others. It does not grant the text any heightened importance or stressed emphasis. Browsers will typically render <code>&lt;i&gt;</code> in italics by default.</p>
+<pre><p><code>Matt graduated &lt;i&gt;summa cum laude&lt;/i&gt; from Yale University with a B.S. in molecular biochemistry and biophysics.</code></p><p>Matt graduated <i lang="la">summa cum laude</i> from Yale University with a B.S. in molecular biochemistry and biophysics.</p></pre>
 </td>
 </tr>
 <tr>
 <td><code>&lt;em&gt;</code></td>
 <td>
-<p><code>&lt;em&gt;</code> is for words that have a stressed emphasis compared to surrounding text. Typically rendered in italics by default.</p>
-<p><pre><code>I &lt;em&gt;cannot wait&lt;/em&gt; to see the zebras!</code></pre></p></td>
+<p><code>&lt;em&gt;</code> is for words that should be read with a stressed vocal emphasis compared to surrounding text. Browsers will typically render <code>&lt;em&gt;</code> in italics by default.</p>
+<pre><p><code>Here, you gain more than a stylish, maintenance-free apartment home&mdash;you gain a &lt;em&gt;whole community&lt;/em&gt; filled with amenities, activities, and services.</code></p><p>Here, you gain more than a stylish, maintenance-free apartment home&mdash;you gain a <em>whole community</em> filled with amenities, activities, and services.</p></pre></td>
 </tr>
 </table>
 
