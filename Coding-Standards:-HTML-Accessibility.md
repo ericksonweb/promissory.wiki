@@ -88,7 +88,9 @@ Sectioning elements define an HTML page's document "outline," which is how scree
 </table>
 
 ### Inline Elements
-Inline semantic elements define the meaning or function of a word, line, or any arbitrary piece of text. There are [many inline semantic text elements](https://developer.mozilla.org/en-US/docs/Web/HTML/Element#inline_text_semantics), but the four below are of particular note &mdash; historically, these elements have been used (or misused) for styling purposes, but their semantic purpose now requires careful attention. Browsers will typically style these elements with default CSS styles, but they **should not be used for styling purposes**.
+Inline semantic elements define the meaning or function of a word, line, or any arbitrary piece of text. There are [many inline semantic text elements](https://developer.mozilla.org/en-US/docs/Web/HTML/Element#inline_text_semantics), but the four below are of particular note &mdash; historically, these four inline elements have been used (or misused) for styling purposes, but their *semantic* purpose now requires careful attention.
+
+Browsers will typically style these elements with default CSS styles, but they **should not be used for styling purposes**.
 
 <table>
 <tr>
