@@ -134,7 +134,7 @@ The `<head>` element (also called the "head tag" &mdash; and not to be confused 
     …
   </header>
   ```
-  
+
 * ...or can be placed inline to describe singular elements or lines of code; for example, to document the closing tags of multiple nested elements.
 
   > **Note:** Closing tag comments should be used on block-level elements whose closing tag is 10 or more lines away from its opening tag.

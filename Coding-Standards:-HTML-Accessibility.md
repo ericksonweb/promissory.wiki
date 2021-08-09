@@ -97,28 +97,37 @@ Browsers will typically style these elements with default CSS styles, but they *
 <td><code>&lt;b&gt;</code></td>
 <td>
 <p><code>&lt;b&gt;</code> is used to simply draw the reader's attention to the element's contents, but does not grant them any heightened importance. Browsers will typically render <code>&lt;b&gt;</code> in a bold font weight by default.</p>
-<pre><p><code>Learn how an Erickson Senior Living managed community adds &lt;b&gt;fun&lt;/b&gt;, &lt;b&gt;freedom&lt;/b&gt; & &lt;b&gt;peace of mind&lt;/b&gt; to your retirement.</code></p><p>Learn how an Erickson Senior Living managed community adds <b>fun</b>, <b>freedom</b> & <b>peace of mind</b> to your retirement.</p></pre>
+<hr>
+<pre><code>Learn how an Erickson Senior Living managed community adds &lt;b&gt;fun&lt;/b&gt;, &lt;b&gt;freedom&lt;/b&gt; & &lt;b&gt;peace of mind&lt;/b&gt; to your retirement.</code></pre>
+<p>Learn how an Erickson Senior Living managed community adds <b>fun</b>, <b>freedom</b> & <b>peace of mind</b> to your retirement.</p>
 </td>
 </tr>
 <tr>
 <td><code>&lt;strong&gt;</code></td>
 <td>
 <p>Unlike <code>&lt;b&gt;</code>, the <code>&lt;strong&gt;</code> element indicates that its contents <em>do</em> have heightened importance, seriousness, or urgency. Browsers will typically render <code>&lt;strong&gt;</code> in a bold font weight by default.</p>
-<pre><p><code>The Priority List is more than just a waiting list; &lt;strong&gt;it's the only way to claim your home here and gain valuable perks&lt;/strong&gt;.</code></p><p>The Priority List is more than just a waiting list; <strong>it's the only way to claim your home here and gain valuable perks</strong>.</p></pre>
+<hr>
+<pre><code>The Priority List is more than just a waiting list; &lt;strong&gt;it's the only way to claim your home here and gain valuable perks&lt;/strong&gt;.</code></pre>
+<p>The Priority List is more than just a waiting list; <strong>it's the only way to claim your home here and gain valuable perks</strong>.</p>
 </td>
 </tr>
 <tr>
 <td><code>&lt;i&gt;</code></td>
 <td>
 <p><code>&lt;i&gt;</code> represents a range of text that is set off from the normal text for some reason, such as idiomatic text, technical terms, taxonomical designations, among others. It does not grant the text any heightened importance or stressed emphasis. Browsers will typically render <code>&lt;i&gt;</code> in italics by default.</p>
-<pre><p><code>Matt graduated &lt;i&gt;summa cum laude&lt;/i&gt; from Yale University with a B.S. in molecular biochemistry and biophysics.</code></p><p>Matt graduated <i lang="la">summa cum laude</i> from Yale University with a B.S. in molecular biochemistry and biophysics.</p></pre>
+<hr>
+<pre><code>Matt graduated &lt;i&gt;summa cum laude&lt;/i&gt; from Yale University with a B.S. in molecular biochemistry and biophysics.</code></pre>
+<p>Matt graduated <i lang="la">summa cum laude</i> from Yale University with a B.S. in molecular biochemistry and biophysics.</p>
 </td>
 </tr>
 <tr>
 <td><code>&lt;em&gt;</code></td>
 <td>
-<p><code>&lt;em&gt;</code> is for words that should be read with a stressed vocal emphasis compared to surrounding text. Browsers will typically render <code>&lt;em&gt;</code> in italics by default.</p>
-<pre><p><code>Here, you gain more than a stylish, maintenance-free apartment home&mdash;you gain a &lt;em&gt;whole community&lt;/em&gt; filled with amenities, activities, and services.</code></p><p>Here, you gain more than a stylish, maintenance-free apartment home&mdash;you gain a <em>whole community</em> filled with amenities, activities, and services.</p></pre></td>
+<p><code>&lt;em&gt;</code> is for words or phrases that should be read with a stressed vocal emphasis compared to surrounding text. Browsers will typically render <code>&lt;em&gt;</code> in italics by default.</p>
+<hr>
+<pre><code>Here, you gain more than a stylish, maintenance-free apartment home&mdash;you gain a &lt;em&gt;whole community&lt;/em&gt; filled with amenities, activities, and services.</code></pre>
+<p>Here, you gain more than a stylish, maintenance-free apartment home &mdash; you gain a <em>whole community</em> filled with amenities, activities, and services.</p>
+</td>
 </tr>
 </table>
 
@@ -222,3 +231,49 @@ Adding alternative ("alt") text to images is a tenet of web accessibility. Visua
 </table>
 
 ---
+
+```html
+<body>
+  <header class="site-header">
+    <img src="" class="site-header__logo">
+    <nav class="site-header__nav">
+      …
+    </nav>
+    <form role="search" class="site-header__search">
+      <input type="search" aria-required="true">
+    </form>
+  </header>
+  <main>
+    <h1>…</h1>
+    <p>…</p>
+    <section>
+      <h2>…</h2>
+      <p>…</p>
+    </section>
+    <section>
+      <h2>…</h2>
+      <p>…</p>
+      <aside>…</aside>
+    </section>
+    <section>
+      <h2>…</h2>
+      <p>…</p>
+      <article>
+        <h2>…</h2>
+        <p>…</p>
+      </article>
+      <article>
+        <h2>…</h2>
+        <p>…</p>
+      </article>
+      <article>
+        <h2>…</h2>
+        <p>…</p>
+      </article>
+    </section>
+  </main>
+  <footer class="site-footer">
+    
+  </footer>
+</body>
+```
