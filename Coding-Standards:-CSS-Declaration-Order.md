@@ -1,4 +1,4 @@
-The following declaration groups and ordering should be adhered to as closely as possible when creating CSS or SCSS files. The list of declarations shown is not exhaustive, but represents those which are most likely to be used on a regular basis.
+The following declaration groups and ordering should be adhered to as closely as possible within each CSS or SCSS ruleset. The list of declarations shown is not exhaustive, but represents those which are most likely to be used on a regular basis.
 
 In general, declarations are ordered by:
 * The scope of their effect on the targeted element.

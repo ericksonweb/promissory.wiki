@@ -116,7 +116,7 @@ Browsers will typically style these elements with default CSS styles, but they *
 <td>
 <p><code>&lt;i&gt;</code> represents a range of text that is set off from the normal text for some reason, such as idiomatic text, technical terms, taxonomical designations, among others. It does not grant the text any heightened importance or stressed emphasis. Browsers will typically render <code>&lt;i&gt;</code> in italics by default.</p>
 <hr>
-<p><code>Matt graduated &lt;i&gt;summa cum laude&lt;/i&gt; from Yale University with a B.S. in molecular biochemistry and biophysics.</code></p>
+<p><code>Matt graduated &lt;i lang="la"&gt;summa cum laude&lt;/i&gt; from Yale University with a B.S. in molecular biochemistry and biophysics.</code></p>
 <blockquote>Matt graduated <i lang="la">summa cum laude</i> from Yale University with a B.S. in molecular biochemistry and biophysics.</blockquote>
 </td>
 </tr>
@@ -125,7 +125,7 @@ Browsers will typically style these elements with default CSS styles, but they *
 <td>
 <p><code>&lt;em&gt;</code> is for words or phrases that should be read with a stressed vocal emphasis compared to surrounding text. Browsers will typically render <code>&lt;em&gt;</code> in italics by default.</p>
 <hr>
-<p><code>Here, you gain more than a stylish, maintenance-free apartment home&mdash;you gain a &lt;em&gt;whole community&lt;/em&gt; filled with amenities, activities, and services.</code></p>
+<p><code>Here, you gain more than a stylish, maintenance-free apartment home &mdash; you gain a &lt;em&gt;whole community&lt;/em&gt; filled with amenities, activities, and services.</code></p>
 <blockquote>Here, you gain more than a stylish, maintenance-free apartment home &mdash; you gain a <em>whole community</em> filled with amenities, activities, and services.</blockquote>
 </td>
 </tr>

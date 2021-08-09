@@ -84,7 +84,6 @@
   ```css
   .apple,
   .orange {
-    counter-reset: section;
     text-transform: small-caps;
   }
   ```

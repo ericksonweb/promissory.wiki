@@ -116,8 +116,8 @@ Organize your SCSS files into the following <a href="https://www.xfive.co/blog/i
 </td>
 </tr>
 <tr>
-<td><b>5.&nbsp;Patterns</b></td>
-<td><i>/scss/<b>5__patterns/</b></i></td>
+<td><b>5.&nbsp;Objects</b></td>
+<td><i>/scss/<b>5__objects/</b></i></td>
 <td colspan="2">Class-based selectors that define reusable layout and object patterns.<br>
 <i>a.k.a. <b>Objects</b> ([[OOCSS|Methodologies#oocss-object-oriented-css]]); <b>Layout</b> ([[SMACSS|Coding Standards: CSS#architecture]])</i>
 </td>
@@ -138,7 +138,7 @@ Organize your SCSS files into the following <a href="https://www.xfive.co/blog/i
 </tr>
 <tr>
 <td><b>8.&nbsp;Theme</b></td>
-<td><i>/scss/<b>7__theme/</b></i></td>
+<td><i>/scss/<b>8__theme/</b></i></td>
 <td colspan="2">Purely visual styles (background, colors, typography, shadows, etc.) that are not part of a specific Component.</td>
 </tr>
 <tr>
