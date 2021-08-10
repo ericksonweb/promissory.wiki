@@ -88,22 +88,22 @@ Sectioning elements define an HTML page's document "outline," which is how scree
 </table>
 
 ### Inline Elements
-Inline semantic elements define the meaning or function of a word, line, or any arbitrary piece of text. There are [many inline semantic text elements](https://developer.mozilla.org/en-US/docs/Web/HTML/Element#inline_text_semantics), but the four below are of particular note &mdash; historically, these four inline elements have been used (or misused) for styling purposes, but their *semantic* purpose now requires careful attention.
+Inline semantic elements define the meaning or function of a word, line, or any arbitrary piece of text. There are [many inline semantic text elements](https://developer.mozilla.org/en-US/docs/Web/HTML/Element#inline_text_semantics), but the four below &mdash; `<b>`, `<strong>`, `<i>` and `<em>` &mdash; are of particular note. Historically, they have been used (or misused) for styling purposes, but their *semantic* purpose now requires careful attention.
 
-Browsers will typically style these elements with default CSS styles, but they **should not be used for styling purposes**.
+Browsers will typically style `<b>`, `<strong>`, `<i>` and `<em>` elements with default CSS styles, but they **should not be used solely for styling purposes**. The intended meaning or purpose of the enclosed text should determine which element you use, and the default styling for these elements can be overridden with CSS.
 
 <table>
 <tr>
-<td><code>&lt;b&gt;</code></td>
+<td><a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/b"><code>&lt;b&gt;</code></a></td>
 <td>
-<p><code>&lt;b&gt;</code> is used to simply draw the reader's attention to the element's contents, but does not grant them any heightened importance. Browsers will typically render <code>&lt;b&gt;</code> in a bold font weight by default.</p>
+<p><code>&lt;b&gt;</code> is used to simply draw the reader's attention to text, but does not grant the text any heightened importance. Browsers will typically render <code>&lt;b&gt;</code> in a bold font weight by default.</p>
 <hr>
 <p><code>Learn how an Erickson Senior Living managed community adds &lt;b&gt;fun&lt;/b&gt;, &lt;b&gt;freedom&lt;/b&gt; & &lt;b&gt;peace of mind&lt;/b&gt; to your retirement.</code></p>
 <blockquote>Learn how an Erickson Senior Living managed community adds <b>fun</b>, <b>freedom</b> & <b>peace of mind</b> to your retirement.</blockquote>
 </td>
 </tr>
 <tr>
-<td><code>&lt;strong&gt;</code></td>
+<td><a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/strong"><code>&lt;strong&gt;</code></a></td>
 <td>
 <p>Unlike <code>&lt;b&gt;</code>, the <code>&lt;strong&gt;</code> element indicates that its contents <em>do</em> have heightened importance, seriousness, or urgency. Browsers will typically render <code>&lt;strong&gt;</code> in a bold font weight by default.</p>
 <hr>
@@ -112,7 +112,7 @@ Browsers will typically style these elements with default CSS styles, but they *
 </td>
 </tr>
 <tr>
-<td><code>&lt;i&gt;</code></td>
+<td><a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/i"><code>&lt;i&gt;</code></a></td>
 <td>
 <p><code>&lt;i&gt;</code> represents a range of text that is set off from the normal text for some reason, such as idiomatic text, technical terms, taxonomical designations, among others. It does not grant the text any heightened importance or stressed emphasis. Browsers will typically render <code>&lt;i&gt;</code> in italics by default.</p>
 <hr>
@@ -121,7 +121,7 @@ Browsers will typically style these elements with default CSS styles, but they *
 </td>
 </tr>
 <tr>
-<td><code>&lt;em&gt;</code></td>
+<td><a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/em"><code>&lt;em&gt;</code></a></td>
 <td>
 <p><code>&lt;em&gt;</code> is for words or phrases that should be read with a stressed vocal emphasis compared to surrounding text. Browsers will typically render <code>&lt;em&gt;</code> in italics by default.</p>
 <hr>
@@ -172,12 +172,13 @@ ARIA properties and states are added via an `aria-[token]=[value]` HTML attribut
 
 ## Image 'alt' Attribute
 
-Adding alternative ("alt") text to images is a tenet of web accessibility. Visually impaired users using screen readers will be able to read an `alt` attribute to better understand the content shown in the image. Alt text also enables search engine crawlers an added opportunity to index site content, increasing SEO benefits.
+Adding alternative ("alt") text to images is a tenet of web accessibility. Visually impaired users using screen readers will be able to read an `alt` attribute to better understand the content shown in the image. Keyword rich alt text also enables search engine crawlers an added opportunity to index site content, increasing SEO benefits.
 
 1. **Describe the image as specifically as possible.** &mdash; Alt text is, first and foremost, designed to provide text explanations of images for users who are unable to see them. If an image truly doesn't convey any meaning/value and is there only for decorative purposes, it should be implemented with CSS, not in HTML.
 2. **Keep it (relatively) short.** &mdash; Most screen readers cut off alt text at around 125 characters, so it's advisable to keep it to that character count or less.
-3. **Use your keywords...** &mdash; While the first priority should be describing and providing context to the image, if it makes sense to do so, include keywords in the alt text of at least one image on the page.
-4. **..but avoid keyword stuffing.** &mdash; Focus instead on writing descriptive alt text that provides context to the image and, if possible, includes your target keyword.
+3. **Use keywords...** &mdash; While the first priority should be describing and providing context to the image, if it makes sense to do so, include keywords in the alt text of at least one image on the page.
+4. **...but avoid keyword stuffing.** &mdash; Focus instead on writing descriptive alt text that provides context to the image and, if possible, includes your target keyword.
+    > **Note:** Copy written for the web should be keyword rich and the list of targeted keywords should be provided by the copywriter.
 5. **Don't use images as text.** &mdash; Screen readers and search engines can't read text within images, so avoid using images in place of words. If you must do so, explain what your photo says within your alt text.
 6. **Don't include "image of," "picture of," etc. in your alt text.** &mdash; It's already assumed your alt text is referring to an image, so there's no need to specify it.
 
