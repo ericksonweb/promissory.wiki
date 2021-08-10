@@ -143,7 +143,7 @@ Organize your SCSS files into the following <a href="https://www.xfive.co/blog/i
 </tr>
 <tr>
 <td><b>9.&nbsp;Utilities</b></td>
-<td><i>/scss/<b>8__utilities/</b></i></td>
+<td><i>/scss/<b>9__utilities/</b></i></td>
 <td colspan="2">High-specificity selectors, overrides and helper classes.</td>
 </tr>
 </table>

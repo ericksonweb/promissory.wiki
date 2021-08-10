@@ -183,12 +183,12 @@ Adding alternative ("alt") text to images is a tenet of web accessibility. Visua
 
 <table>
 <tr>
-<td rowspan="3" width="327"><img src="https://preppykitchen.com/wp-content/uploads/2019/08/Pancakes-recipe-1200.jpg" width="300" alt="A stack of pancakes with syrup and a pat of butter on top."></td>
+<td rowspan="3" width="327"><img src="images/senior-couple.jpg" width="300" alt="A happy senior couple going for a relaxing walk in the park."></td>
 <td>
 <p>
 <b>Okay:</b><br>
 <code>
-&lt;img src="https://preppykitchen.com/wp-content/uploads/2019/08/Pancakes-recipe-1200.jpg" width="300" alt="pancakes"&gt;
+&lt;img src="images/senior-couple.jpg" width="300" alt="senior couple"&gt;
 </code>
 </p>
 </td>
@@ -198,7 +198,7 @@ Adding alternative ("alt") text to images is a tenet of web accessibility. Visua
 <p>
 <b>Better:</b><br>
 <code>
-&lt;img src="https://preppykitchen.com/wp-content/uploads/2019/08/Pancakes-recipe-1200.jpg" width="300" alt="A stack of pancakes."&gt;
+&lt;img src="images/senior-couple.jpg" width="300" alt="A happy senior couple."&gt;
 </code>
 </p>
 </td>
@@ -208,7 +208,7 @@ Adding alternative ("alt") text to images is a tenet of web accessibility. Visua
 <p>
 <b>Best:</b><br>
 <code>
-&lt;img src="https://preppykitchen.com/wp-content/uploads/2019/08/Pancakes-recipe-1200.jpg" width="300" alt="A stack of pancakes covered with syrup and a pat of butter on top."&gt;
+&lt;img src="images/senior-couple.jpg" width="300" alt="A happy senior couple smiling while walking in the park."&gt;
 </code>
 </p>
 </td>
