@@ -183,7 +183,7 @@ Adding alternative ("alt") text to images is a tenet of web accessibility. Visua
 
 <table>
 <tr>
-<td rowspan="3" width="327"><img src="images/senior-couple.jpg" width="300" alt="A happy senior couple going for a relaxing walk in the park."></td>
+<td rowspan="3" width="327"><img src="images/senior-couple.jpg" width="300" alt="A happy senior couple enjoying our outdoor walking path."></td>
 <td>
 <p>
 <b>Okay:</b><br>
@@ -208,7 +208,7 @@ Adding alternative ("alt") text to images is a tenet of web accessibility. Visua
 <p>
 <b>Best:</b><br>
 <code>
-&lt;img src="images/senior-couple.jpg" width="300" alt="A happy senior couple smiling while walking in the park."&gt;
+&lt;img src="images/senior-couple.jpg" width="300" alt="A happy senior couple enjoying our outdoor walking path."&gt;
 </code>
 </p>
 </td>
