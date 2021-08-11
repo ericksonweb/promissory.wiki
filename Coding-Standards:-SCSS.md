@@ -116,8 +116,8 @@ Organize your SCSS files into the following <a href="https://www.xfive.co/blog/i
 </td>
 </tr>
 <tr>
-<td><b>5.&nbsp;Objects</b></td>
-<td><i>/scss/<b>5__objects/</b></i></td>
+<td><b>5.&nbsp;Structure</b></td>
+<td><i>/scss/<b>5__structure/</b></i></td>
 <td colspan="2">Class-based selectors that define reusable layout and object patterns.<br>
 <i>a.k.a. <b>Objects</b> ([[OOCSS|Methodologies#oocss-object-oriented-css]]); <b>Layout</b> ([[SMACSS|Coding Standards: CSS#architecture]])</i>
 </td>
